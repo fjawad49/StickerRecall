@@ -8,10 +8,10 @@ CSE 518 (Foundations of HCI) individual project, Fall 2026, Stony Brook Universi
 
 | Item | Link |
 |---|---|
-| 3-minute demo video | _TODO: add link_ |
+| 3-minute demo video | [Google Drive](https://drive.google.com/file/d/1S4460VmrnCq_s5-kSb_uMOTLwi9EcS5h/view?usp=sharing) |
 | Source code + code structure | this repo (see [Code structure](#code-structure)) |
 | Revised presentation slides | [Google Slides](https://docs.google.com/presentation/d/1QH7vAYPxG531nrOMB8tT12MmZFvFBxS0OwrcqXAykWc/edit?usp=sharing) |
-| Final report | _TODO: add link_ |
+| Final report | Submitted separately (PDF) |
 
 ## Overview
 
