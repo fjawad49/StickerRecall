@@ -31,6 +31,10 @@ open class ChatActivity : Activity() {
 
         // the keyboard runs in the same app, so its Undo can take back the last sticker sent here
         var undoLastSticker: (() -> Unit)? = null
+
+        // true while the too-late demo is on screen (more reliable than BROWSE_DEMO, which Android
+        // drops when it restarts the text box, e.g. when typing with the laptop keyboard)
+        var tooLateOnScreen = false
     }
 
     private var lastSticker: android.view.View? = null
@@ -117,11 +121,13 @@ open class ChatActivity : Activity() {
     override fun onResume() {
         super.onResume()
         undoLastSticker = { undoSticker() }
+        tooLateOnScreen = tooLateDemo
     }
 
     override fun onPause() {
         super.onPause()
         undoLastSticker = null
+        tooLateOnScreen = false
     }
 
     private fun onSticker(uri: Uri) {
@@ -181,7 +187,9 @@ open class ChatActivity : Activity() {
         scrollDown()
     }
 
-    private fun scrollDown() = scroll.post { scroll.fullScroll(ScrollView.FOCUS_DOWN) }
+    // smoothScrollTo, not fullScroll(FOCUS_DOWN): fullScroll also moves focus off the text box,
+    // which disconnects the keyboard every time a new message arrives
+    private fun scrollDown() = scroll.post { scroll.smoothScrollTo(0, list.height) }
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
     private fun pill(color: Int) = GradientDrawable().apply { setColor(color); cornerRadius = dp(18).toFloat() }
 }

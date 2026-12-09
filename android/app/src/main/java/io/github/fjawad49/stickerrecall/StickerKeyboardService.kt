@@ -125,11 +125,12 @@ class StickerKeyboardService : InputMethodService() {
 
     override fun onStartInputView(info: EditorInfo?, restarting: Boolean) {
         super.onStartInputView(info, restarting)
+        demoField = info?.privateImeOptions?.contains(ChatActivity.BROWSE_DEMO) == true
         dismissed = false
         symbols = false
         browsing = false
         updateAutoShift()
-        renderKeys()
+        renderKeys() // also hides the suggestion strip in the too-late demo (a normal keyboard without StickerRecall)
         scheduleRefresh()
     }
 
@@ -150,6 +151,7 @@ class StickerKeyboardService : InputMethodService() {
 
     private fun refresh() {
         if (!::stripItems.isInitialized) return
+        if (browseDemo()) return // no suggestions in the too-late demo
         val text = currentText()
         if (text.isBlank()) dismissed = false
         val matcher = Engine.matcher
@@ -318,7 +320,8 @@ class StickerKeyboardService : InputMethodService() {
     private fun renderKeys() {
         if (!::keysArea.isInitialized) return
         keysArea.removeAllViews()
-        strip.visibility = if (browsing) View.GONE else View.VISIBLE // no suggestions while browsing the grid
+        // no suggestions while browsing the grid, or anywhere in the too-late demo
+        strip.visibility = if (browsing || browseDemo()) View.GONE else View.VISIBLE
         if (browsing) return renderGrid()
         if (!symbols) {
             addRow(letters("qwertyuiop"))
@@ -362,7 +365,9 @@ class StickerKeyboardService : InputMethodService() {
     }
 
     // ------------------------------------------------------------------ sticker list (☺)
-    private fun browseDemo() = currentInputEditorInfo?.privateImeOptions?.contains(ChatActivity.BROWSE_DEMO) == true
+    // set from the EditorInfo passed to onStartInputView (currentInputEditorInfo can still be the old field there)
+    private var demoField = false
+    private fun browseDemo() = demoField || ChatActivity.tooLateOnScreen
 
     private fun renderGrid() {
         if (browseDemo()) return renderDemoGrid()

@@ -24,7 +24,7 @@ class StickersActivity : Activity() {
     companion object {
         private const val PICK_IMAGE = 1
         const val EXTRA_LABEL = "label" // prefilled label (from the keyboard's ＋ button)
-        const val EXTRA_FROM_KEYBOARD = "fromKeyboard" // go back to the chat after creating
+        const val EXTRA_FROM_KEYBOARD = "fromKeyboard" // opened from the keyboard: go straight to the gallery
     }
 
     private val pad by lazy { (16 * resources.displayMetrics.density).toInt() }
@@ -34,6 +34,7 @@ class StickersActivity : Activity() {
     private lateinit var meaningInput: EditText
     private lateinit var status: TextView
     private lateinit var listView: LinearLayout
+    private lateinit var scroller: ScrollView
     private var pickedImage: Uri? = null
     private var pickedCopy: java.io.File? = null
     private var busy = false
@@ -96,7 +97,8 @@ class StickersActivity : Activity() {
             status.text = "Server saved: ${CustomStickers.serverUrl(this)}"
         })
 
-        setContentView(ScrollView(this).apply { addView(col) })
+        scroller = ScrollView(this).apply { addView(col) }
+        setContentView(scroller)
         renderList()
         // opened from the keyboard's ＋: go straight to the gallery
         if (savedInstanceState == null && intent.getBooleanExtra(EXTRA_FROM_KEYBOARD, false)) pickFromGallery()
@@ -169,12 +171,11 @@ class StickersActivity : Activity() {
                     labelsInput.text.clear()
                     meaningInput.text.clear()
                 }
+                // stay here and open the new sticker so its other ways to say it can be checked
+                // (the ← in the title bar goes back to the chat)
+                if (result.startsWith("Added")) expanded.add(id)
                 renderList()
-                // opened from the keyboard: go straight back to the chat
-                if (result.startsWith("Added") && intent.getBooleanExtra(EXTRA_FROM_KEYBOARD, false)) {
-                    android.widget.Toast.makeText(this, result, android.widget.Toast.LENGTH_LONG).show()
-                    finish()
-                }
+                if (result.startsWith("Added")) scroller.post { scroller.smoothScrollTo(0, listView.top) }
             }
         }.start()
     }
