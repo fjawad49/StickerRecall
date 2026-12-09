@@ -1,0 +1,48 @@
+# Private working notes
+PROJECT_SUMMARY.md
+CODE_GUIDE.md
+PROJECT_WALKTHROUGH.md
+PRESENTATION_PLAN.md
+SLIDE_NOTES.md
+NECESSARY_FIXES.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies / builds
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets
+.env
+.env.*
+
+# Android build output and generated assets (rebuild assets with: npm run export-android)
+android/.gradle/
+android/.idea/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/*
+# except the extra memes for the too-late demo grid (export-android doesn't create these)
+!android/app/src/main/assets/stickers_extra/
+
+# Android: built apps, signing keys, other local files
+*.apk
+*.aab
+*.jks
+*.keystore
+android/captures/
+android/.cxx/
+
+# Logs and local tool settings
+*.log
+.claude/

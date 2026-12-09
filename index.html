@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <title>StickerRecall</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Researcher controls: not part of the product UI. Used to switch study conditions. -->
+    <div class="controls" id="controls">
+      <div class="segmented" role="radiogroup" aria-label="Retrieval method">
+        <button data-mode="browse">Browse</button>
+        <button data-mode="exact">Exact label</button>
+        <button data-mode="semantic">StickerRecall</button>
+      </div>
+      <label class="toggle"><input type="checkbox" id="debug" /> Match details</label>
+      <span class="status" id="status">Loading on-device model…</span>
+    </div>
+
+    <div class="phone">
+      <header class="chat-header">
+        <div class="avatar">👯</div>
+        <div>
+          <div class="chat-title">Besties</div>
+          <div class="chat-sub">Maya, Jordan, Sam</div>
+        </div>
+        <button class="link-btn" id="open-editor">Edit my stickers</button>
+      </header>
+
+      <main class="messages" id="messages"></main>
+
+      <div class="toast hidden" id="toast"></div>
+
+      <div class="suggestions hidden" id="suggestions" aria-label="Sticker suggestions">
+        <div class="suggestion-list" id="suggestion-list"></div>
+        <button class="dismiss" id="dismiss" aria-label="Dismiss suggestions">✕</button>
+      </div>
+
+      <div class="panel hidden" id="panel">
+        <div class="panel-title">My stickers (tap one to send it)</div>
+        <div class="grid" id="grid"></div>
+      </div>
+
+      <form class="composer" id="composer" autocomplete="off">
+        <button type="button" class="icon-btn" id="toggle-panel" title="My stickers" aria-label="My stickers"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v9l-7 7H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M21 14h-5a2 2 0 0 0-2 2v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+        <input id="input" placeholder="Message" enterkeyhint="send" />
+        <button type="submit" class="send" aria-label="Send">↑</button>
+      </form>
+
+      <!-- Sticker label editor -->
+      <section class="editor hidden" id="editor">
+        <header class="editor-header">
+          <button class="icon-btn" id="close-editor" aria-label="Back">‹</button>
+          <div class="chat-title">My stickers</div>
+          <button class="link-btn" id="reset">Reset</button>
+        </header>
+        <p class="editor-hint">Give each sticker your own words. StickerRecall suggests it when you type something that <em>means</em> the same.</p>
+        <button class="add-btn" id="add-toggle">+ Add sticker</button>
+        <form class="editor-row add-form hidden" id="add-form" autocomplete="off">
+          <label class="pick" title="Choose an image">
+            <input type="file" accept="image/*" id="add-image" hidden />
+            <span id="add-preview">＋<br />image</span>
+          </label>
+          <div>
+            <label>My words for this sticker (comma-separated)<input id="add-labels" placeholder="e.g. you're cooked" /></label>
+            <label>What it means to me (optional)<input id="add-meaning" placeholder="e.g. you're doomed, it's over" /></label>
+            <div class="meta">
+              <button type="submit">Add sticker</button>
+              <button type="button" id="add-cancel">Cancel</button>
+              <span id="add-status"></span>
+            </div>
+          </div>
+        </form>
+        <div class="editor-list" id="editor-list"></div>
+      </section>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,543 @@
+{
+ "omg I'm dead this video": [
+  "im-dead",
+  "crying-rn"
+ ],
+ "I can't stop laughing at this": [
+  "im-dead",
+  "crying-rn"
+ ],
+ "LMAOOO I'm wheezing": [
+  "im-dead",
+  "crying-rn"
+ ],
+ "did you see what he did at the party last night hahahaha": [
+  "im-dead",
+  "spill-tea",
+  "clown"
+ ],
+ "bro you're cooked": [
+  "youre-cooked",
+  "im-dead",
+  "clown"
+ ],
+ "it's over for you": [
+  "youre-cooked",
+  "clown",
+  "im-dead"
+ ],
+ "you're so finished lol, no coming back from that": [
+  "youre-cooked",
+  "im-dead",
+  "clown"
+ ],
+ "the final is tomorrow and you haven't opened the textbook?": [
+  "youre-cooked",
+  "clown",
+  "red-flag"
+ ],
+ "bet see you there": [
+  "bet",
+  "omw",
+  "say-less"
+ ],
+ "okay sounds good to me": [
+  "bet",
+  "say-less",
+  "we-move"
+ ],
+ "say no more, I'm down": [
+  "say-less",
+  "bet",
+  "lets-go"
+ ],
+ "yeah 7 at the library works for me": [
+  "bet",
+  "say-less",
+  "omw"
+ ],
+ "honestly that album was mid": [
+  "mid",
+  "it-is-what-it-is"
+ ],
+ "that movie was so average": [
+  "mid"
+ ],
+ "it was aight, nothing special": [
+  "mid",
+  "it-is-what-it-is"
+ ],
+ "everyone hyped that restaurant up but the food was just okay": [
+  "mid",
+  "it-is-what-it-is"
+ ],
+ "go touch grass": [
+  "touch-grass",
+  "clown",
+  "youre-cooked"
+ ],
+ "you need to log off and go outside": [
+  "touch-grass",
+  "youre-cooked",
+  "clown"
+ ],
+ "you're way too chronically online": [
+  "touch-grass",
+  "clown",
+  "youre-cooked"
+ ],
+ "you've been on twitter arguing with strangers for 6 hours": [
+  "touch-grass",
+  "clown",
+  "youre-cooked"
+ ],
+ "no cap that was the best burger ever": [
+  "no-cap",
+  "the-goat",
+  "slay"
+ ],
+ "I swear I'm telling the truth": [
+  "no-cap"
+ ],
+ "deadass fr fr": [
+  "no-cap"
+ ],
+ "I'm being so serious right now, I'm not joking": [
+  "no-cap"
+ ],
+ "slay queen": [
+  "slay",
+  "the-goat",
+  "lets-go"
+ ],
+ "you look absolutely amazing in that outfit": [
+  "slay",
+  "the-goat",
+  "no-cap"
+ ],
+ "you ate that up and left no crumbs": [
+  "slay",
+  "the-goat",
+  "lets-go"
+ ],
+ "just got the job offer after that interview!!": [
+  "lets-go",
+  "slay",
+  "the-goat"
+ ],
+ "oh well it is what it is": [
+  "it-is-what-it-is",
+  "we-move",
+  "so-done"
+ ],
+ "nothing we can do about it now": [
+  "it-is-what-it-is",
+  "we-move",
+  "so-done"
+ ],
+ "welp. shrug": [
+  "it-is-what-it-is",
+  "we-move",
+  "so-done"
+ ],
+ "my flight got cancelled again, guess I'm stuck here": [
+  "it-is-what-it-is",
+  "so-done",
+  "crying-rn"
+ ],
+ "literally crying rn": [
+  "crying-rn",
+  "im-dead",
+  "heartbroken"
+ ],
+ "I'm so sad I'm in tears": [
+  "crying-rn",
+  "heartbroken",
+  "so-done"
+ ],
+ "I'm sobbing this is so sad": [
+  "crying-rn",
+  "heartbroken"
+ ],
+ "the ending of that movie destroyed me emotionally": [
+  "crying-rn",
+  "heartbroken",
+  "im-dead"
+ ],
+ "that's a huge red flag": [
+  "red-flag",
+  "clown",
+  "so-done"
+ ],
+ "that's a warning sign, stay away from him": [
+  "red-flag",
+  "clown"
+ ],
+ "run bestie, he's sus": [
+  "red-flag",
+  "clown",
+  "spill-tea"
+ ],
+ "he still texts his ex every night and gets mad when I go out": [
+  "red-flag",
+  "clown",
+  "so-done"
+ ],
+ "messi is the goat": [
+  "the-goat",
+  "no-cap",
+  "slay"
+ ],
+ "best of all time, nobody comes close": [
+  "the-goat",
+  "no-cap",
+  "slay"
+ ],
+ "he's so goated": [
+  "the-goat",
+  "slay",
+  "no-cap"
+ ],
+ "she just won her fifth championship in a row": [
+  "the-goat",
+  "slay",
+  "lets-go"
+ ],
+ "that's clown behavior": [
+  "clown",
+  "red-flag",
+  "so-done"
+ ],
+ "you're being ridiculous and making a fool of yourself": [
+  "clown",
+  "touch-grass",
+  "red-flag"
+ ],
+ "you're such a goofy": [
+  "clown",
+  "im-dead"
+ ],
+ "he showed up to the wrong exam room and argued with the proctor": [
+  "clown",
+  "im-dead",
+  "youre-cooked"
+ ],
+ "I'm so done with this class": [
+  "so-done",
+  "it-is-what-it-is",
+  "crying-rn"
+ ],
+ "I'm exhausted and I give up": [
+  "so-done",
+  "it-is-what-it-is",
+  "melting"
+ ],
+ "I can't anymore, I'm over it": [
+  "so-done",
+  "it-is-what-it-is",
+  "we-move"
+ ],
+ "third all-nighter this week and the code still doesn't compile": [
+  "so-done",
+  "crying-rn",
+  "it-is-what-it-is"
+ ],
+ "spill the tea": [
+  "spill-tea"
+ ],
+ "tell me everything that happened": [
+  "spill-tea"
+ ],
+ "wait what's the gossip, I need details": [
+  "spill-tea"
+ ],
+ "wait what happened with sarah and mike??": [
+  "spill-tea"
+ ],
+ "pizza night anyone?": [
+  "pizza-night",
+  "lets-go",
+  "omw"
+ ],
+ "want to grab dinner together tonight": [
+  "pizza-night",
+  "bet",
+  "omw"
+ ],
+ "who's tryna get food rn": [
+  "pizza-night",
+  "omw",
+  "lets-go"
+ ],
+ "I'm starving and don't want to cook": [
+  "pizza-night",
+  "so-done",
+  "melting"
+ ],
+ "let's go!!": [
+  "lets-go",
+  "slay",
+  "bet"
+ ],
+ "yes!! I'm so excited for you": [
+  "lets-go",
+  "slay",
+  "love-yall"
+ ],
+ "W W W huge dub": [
+  "lets-go",
+  "slay",
+  "the-goat"
+ ],
+ "we just won the game in overtime": [
+  "lets-go",
+  "the-goat",
+  "slay"
+ ],
+ "I'm melting from embarrassment": [
+  "melting",
+  "im-dead",
+  "crying-rn"
+ ],
+ "this is so awkward I want to disappear": [
+  "melting",
+  "im-dead",
+  "so-done"
+ ],
+ "the cringe is unbearable": [
+  "im-dead",
+  "clown",
+  "so-done"
+ ],
+ "I just waved at someone who was waving at the person behind me": [
+  "im-dead",
+  "clown",
+  "crying-rn"
+ ],
+ "thank you so much!": [
+  "thank-you",
+  "love-yall"
+ ],
+ "I really appreciate your help": [
+  "thank-you",
+  "love-yall"
+ ],
+ "tysm you're a lifesaver": [
+  "thank-you",
+  "the-goat",
+  "love-yall"
+ ],
+ "you covered my shift so I could go to the concert": [
+  "thank-you",
+  "the-goat",
+  "love-yall"
+ ],
+ "say less": [
+  "say-less",
+  "bet",
+  "we-move"
+ ],
+ "you don't need to explain, I'm in": [
+  "say-less",
+  "bet",
+  "omw"
+ ],
+ "already on it, no need to convince me": [
+  "say-less",
+  "bet",
+  "omw"
+ ],
+ "free food in the student center?? I'm there": [
+  "omw",
+  "lets-go",
+  "say-less"
+ ],
+ "didn't get it but we move": [
+  "we-move",
+  "it-is-what-it-is",
+  "heartbroken"
+ ],
+ "time to move on and keep going": [
+  "we-move",
+  "it-is-what-it-is",
+  "lets-go"
+ ],
+ "onto the next one, not letting it stop me": [
+  "we-move",
+  "it-is-what-it-is",
+  "lets-go"
+ ],
+ "got rejected from that internship but I have two more interviews": [
+  "we-move",
+  "it-is-what-it-is",
+  "heartbroken"
+ ],
+ "big brain move": [
+  "big-brain",
+  "the-goat",
+  "slay"
+ ],
+ "that's a really clever idea": [
+  "big-brain",
+  "the-goat",
+  "slay"
+ ],
+ "genius level play, 200 iq": [
+  "big-brain",
+  "the-goat",
+  "slay"
+ ],
+ "what if we just split the project so each person writes one section": [
+  "big-brain",
+  "bet",
+  "say-less"
+ ],
+ "I'm heartbroken": [
+  "heartbroken",
+  "crying-rn",
+  "it-is-what-it-is"
+ ],
+ "she broke up with me and I'm devastated": [
+  "heartbroken",
+  "crying-rn",
+  "so-done"
+ ],
+ "I got my heart stomped on fr": [
+  "heartbroken",
+  "crying-rn",
+  "it-is-what-it-is"
+ ],
+ "we were together for three years and he just ended it over text": [
+  "heartbroken",
+  "crying-rn",
+  "red-flag"
+ ],
+ "love y'all": [
+  "love-yall",
+  "thank-you"
+ ],
+ "you guys mean so much to me": [
+  "love-yall",
+  "thank-you",
+  "crying-rn"
+ ],
+ "my besties fr, ily all": [
+  "love-yall",
+  "the-goat",
+  "thank-you"
+ ],
+ "thanks for the surprise birthday party everyone": [
+  "thank-you",
+  "love-yall",
+  "crying-rn"
+ ],
+ "omw": [
+  "omw",
+  "lets-go",
+  "bet"
+ ],
+ "I'm heading over right now": [
+  "omw",
+  "lets-go",
+  "bet"
+ ],
+ "pulling up in 5": [
+  "omw",
+  "bet",
+  "lets-go"
+ ],
+ "leaving my dorm now, be there in ten": [
+  "omw",
+  "lets-go",
+  "bet"
+ ],
+ "can you send me the notes from class": [],
+ "what time is the meeting tomorrow": [],
+ "I left my charger in your car": [
+  "clown",
+  "it-is-what-it-is"
+ ],
+ "the bus is running late again": [
+  "it-is-what-it-is",
+  "so-done",
+  "omw"
+ ],
+ "did you finish the reading for monday": [],
+ "my mom says hi": [
+  "love-yall"
+ ],
+ "how much was the electricity bill": [],
+ "what is the wifi password": [],
+ "can you pick up milk on the way home": [
+  "bet",
+  "omw",
+  "say-less"
+ ],
+ "the professor moved the deadline to friday": [
+  "lets-go",
+  "thank-you",
+  "we-move"
+ ],
+ "I am going to the gym later": [
+  "omw",
+  "lets-go"
+ ],
+ "do you have a spare umbrella": [],
+ "which room is the lab in": [],
+ "remind me to call the dentist": [],
+ "the package should arrive on thursday": [],
+ "I need to do laundry tonight": [],
+ "what did you get for question 3": [],
+ "is the store open on sunday": [],
+ "my phone battery is at 10 percent": [
+  "it-is-what-it-is",
+  "crying-rn",
+  "youre-cooked"
+ ],
+ "send me the address please": [
+  "omw",
+  "thank-you"
+ ],
+ "i cooked dinner for my family tonight": [
+  "love-yall"
+ ],
+ "the chicken needs to be cooked for 40 more minutes": [],
+ "my phone is dead, i will text you when it charges": [],
+ "the plant on my desk is dead again": [
+  "it-is-what-it-is",
+  "heartbroken",
+  "crying-rn"
+ ],
+ "can you mow the grass this weekend": [],
+ "touch the screen twice to unlock it": [],
+ "the lifeguard put up a red flag at the beach": [],
+ "he lost a bet with his brother": [
+  "im-dead",
+  "youre-cooked",
+  "clown"
+ ],
+ "the goat at the petting zoo tried to eat my sleeve": [
+  "im-dead",
+  "crying-rn"
+ ],
+ "the ice cream is melting in the car": [
+  "melting"
+ ],
+ "put the cap back on the marker": [],
+ "i am making green tea, do you want some": [],
+ "the clown at the birthday party was hired for two hours": [],
+ "i'm done with the laundry, it's in the dryer": [],
+ "we move into the new apartment on the first": [
+  "lets-go"
+ ],
+ "the pizza place closes at 10 on weekdays": [
+  "pizza-night"
+ ],
+ "let's go over the slides before class": [],
+ "the brain scan results came back normal": [
+  "lets-go",
+  "thank-you"
+ ],
+ "midterm grades are posted on the portal": [],
+ "say the full address slowly so i can write it down": []
+}

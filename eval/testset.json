@@ -1,0 +1,582 @@
+[
+ {
+  "text": "omg I'm dead this video",
+  "target": "im-dead",
+  "type": "exact"
+ },
+ {
+  "text": "I can't stop laughing at this",
+  "target": "im-dead",
+  "type": "paraphrase"
+ },
+ {
+  "text": "LMAOOO I'm wheezing",
+  "target": "im-dead",
+  "type": "slang"
+ },
+ {
+  "text": "did you see what he did at the party last night hahahaha",
+  "target": "im-dead",
+  "type": "context"
+ },
+ {
+  "text": "bro you're cooked",
+  "target": "youre-cooked",
+  "type": "exact"
+ },
+ {
+  "text": "it's over for you",
+  "target": "youre-cooked",
+  "type": "paraphrase"
+ },
+ {
+  "text": "you're so finished lol, no coming back from that",
+  "target": "youre-cooked",
+  "type": "slang"
+ },
+ {
+  "text": "the final is tomorrow and you haven't opened the textbook?",
+  "target": "youre-cooked",
+  "type": "context"
+ },
+ {
+  "text": "bet see you there",
+  "target": "bet",
+  "type": "exact"
+ },
+ {
+  "text": "okay sounds good to me",
+  "target": "bet",
+  "type": "paraphrase"
+ },
+ {
+  "text": "say no more, I'm down",
+  "target": "bet",
+  "type": "slang"
+ },
+ {
+  "text": "yeah 7 at the library works for me",
+  "target": "bet",
+  "type": "context"
+ },
+ {
+  "text": "honestly that album was mid",
+  "target": "mid",
+  "type": "exact"
+ },
+ {
+  "text": "that movie was so average",
+  "target": "mid",
+  "type": "paraphrase"
+ },
+ {
+  "text": "it was aight, nothing special",
+  "target": "mid",
+  "type": "slang"
+ },
+ {
+  "text": "everyone hyped that restaurant up but the food was just okay",
+  "target": "mid",
+  "type": "context"
+ },
+ {
+  "text": "go touch grass",
+  "target": "touch-grass",
+  "type": "exact"
+ },
+ {
+  "text": "you need to log off and go outside",
+  "target": "touch-grass",
+  "type": "paraphrase"
+ },
+ {
+  "text": "you're way too chronically online",
+  "target": "touch-grass",
+  "type": "slang"
+ },
+ {
+  "text": "you've been on twitter arguing with strangers for 6 hours",
+  "target": "touch-grass",
+  "type": "context"
+ },
+ {
+  "text": "no cap that was the best burger ever",
+  "target": "no-cap",
+  "type": "exact"
+ },
+ {
+  "text": "I swear I'm telling the truth",
+  "target": "no-cap",
+  "type": "paraphrase"
+ },
+ {
+  "text": "deadass fr fr",
+  "target": "no-cap",
+  "type": "slang"
+ },
+ {
+  "text": "I'm being so serious right now, I'm not joking",
+  "target": "no-cap",
+  "type": "context"
+ },
+ {
+  "text": "slay queen",
+  "target": "slay",
+  "type": "exact"
+ },
+ {
+  "text": "you look absolutely amazing in that outfit",
+  "target": "slay",
+  "type": "paraphrase"
+ },
+ {
+  "text": "you ate that up and left no crumbs",
+  "target": "slay",
+  "type": "slang"
+ },
+ {
+  "text": "just got the job offer after that interview!!",
+  "target": "slay",
+  "type": "context"
+ },
+ {
+  "text": "oh well it is what it is",
+  "target": "it-is-what-it-is",
+  "type": "exact"
+ },
+ {
+  "text": "nothing we can do about it now",
+  "target": "it-is-what-it-is",
+  "type": "paraphrase"
+ },
+ {
+  "text": "welp. shrug",
+  "target": "it-is-what-it-is",
+  "type": "slang"
+ },
+ {
+  "text": "my flight got cancelled again, guess I'm stuck here",
+  "target": "it-is-what-it-is",
+  "type": "context"
+ },
+ {
+  "text": "literally crying rn",
+  "target": "crying-rn",
+  "type": "exact"
+ },
+ {
+  "text": "I'm so sad I'm in tears",
+  "target": "crying-rn",
+  "type": "paraphrase"
+ },
+ {
+  "text": "I'm sobbing this is so sad",
+  "target": "crying-rn",
+  "type": "slang"
+ },
+ {
+  "text": "the ending of that movie destroyed me emotionally",
+  "target": "crying-rn",
+  "type": "context"
+ },
+ {
+  "text": "that's a huge red flag",
+  "target": "red-flag",
+  "type": "exact"
+ },
+ {
+  "text": "that's a warning sign, stay away from him",
+  "target": "red-flag",
+  "type": "paraphrase"
+ },
+ {
+  "text": "run bestie, he's sus",
+  "target": "red-flag",
+  "type": "slang"
+ },
+ {
+  "text": "he still texts his ex every night and gets mad when I go out",
+  "target": "red-flag",
+  "type": "context"
+ },
+ {
+  "text": "messi is the goat",
+  "target": "the-goat",
+  "type": "exact"
+ },
+ {
+  "text": "best of all time, nobody comes close",
+  "target": "the-goat",
+  "type": "paraphrase"
+ },
+ {
+  "text": "he's so goated",
+  "target": "the-goat",
+  "type": "slang"
+ },
+ {
+  "text": "she just won her fifth championship in a row",
+  "target": "the-goat",
+  "type": "context"
+ },
+ {
+  "text": "that's clown behavior",
+  "target": "clown",
+  "type": "exact"
+ },
+ {
+  "text": "you're being ridiculous and making a fool of yourself",
+  "target": "clown",
+  "type": "paraphrase"
+ },
+ {
+  "text": "you're such a goofy",
+  "target": "clown",
+  "type": "slang"
+ },
+ {
+  "text": "he showed up to the wrong exam room and argued with the proctor",
+  "target": "clown",
+  "type": "context"
+ },
+ {
+  "text": "I'm so done with this class",
+  "target": "so-done",
+  "type": "exact"
+ },
+ {
+  "text": "I'm exhausted and I give up",
+  "target": "so-done",
+  "type": "paraphrase"
+ },
+ {
+  "text": "I can't anymore, I'm over it",
+  "target": "so-done",
+  "type": "slang"
+ },
+ {
+  "text": "third all-nighter this week and the code still doesn't compile",
+  "target": "so-done",
+  "type": "context"
+ },
+ {
+  "text": "spill the tea",
+  "target": "spill-tea",
+  "type": "exact"
+ },
+ {
+  "text": "tell me everything that happened",
+  "target": "spill-tea",
+  "type": "paraphrase"
+ },
+ {
+  "text": "wait what's the gossip, I need details",
+  "target": "spill-tea",
+  "type": "slang"
+ },
+ {
+  "text": "wait what happened with sarah and mike??",
+  "target": "spill-tea",
+  "type": "context"
+ },
+ {
+  "text": "pizza night anyone?",
+  "target": "pizza-night",
+  "type": "exact"
+ },
+ {
+  "text": "want to grab dinner together tonight",
+  "target": "pizza-night",
+  "type": "paraphrase"
+ },
+ {
+  "text": "who's tryna get food rn",
+  "target": "pizza-night",
+  "type": "slang"
+ },
+ {
+  "text": "I'm starving and don't want to cook",
+  "target": "pizza-night",
+  "type": "context"
+ },
+ {
+  "text": "let's go!!",
+  "target": "lets-go",
+  "type": "exact"
+ },
+ {
+  "text": "yes!! I'm so excited for you",
+  "target": "lets-go",
+  "type": "paraphrase"
+ },
+ {
+  "text": "W W W huge dub",
+  "target": "lets-go",
+  "type": "slang"
+ },
+ {
+  "text": "we just won the game in overtime",
+  "target": "lets-go",
+  "type": "context"
+ },
+ {
+  "text": "I'm melting from embarrassment",
+  "target": "melting",
+  "type": "exact"
+ },
+ {
+  "text": "this is so awkward I want to disappear",
+  "target": "melting",
+  "type": "paraphrase"
+ },
+ {
+  "text": "the cringe is unbearable",
+  "target": "melting",
+  "type": "slang"
+ },
+ {
+  "text": "I just waved at someone who was waving at the person behind me",
+  "target": "melting",
+  "type": "context"
+ },
+ {
+  "text": "thank you so much!",
+  "target": "thank-you",
+  "type": "exact"
+ },
+ {
+  "text": "I really appreciate your help",
+  "target": "thank-you",
+  "type": "paraphrase"
+ },
+ {
+  "text": "tysm you're a lifesaver",
+  "target": "thank-you",
+  "type": "slang"
+ },
+ {
+  "text": "you covered my shift so I could go to the concert",
+  "target": "thank-you",
+  "type": "context"
+ },
+ {
+  "text": "say less",
+  "target": "say-less",
+  "type": "exact"
+ },
+ {
+  "text": "you don't need to explain, I'm in",
+  "target": "say-less",
+  "type": "paraphrase"
+ },
+ {
+  "text": "already on it, no need to convince me",
+  "target": "say-less",
+  "type": "slang"
+ },
+ {
+  "text": "free food in the student center?? I'm there",
+  "target": "say-less",
+  "type": "context"
+ },
+ {
+  "text": "didn't get it but we move",
+  "target": "we-move",
+  "type": "exact"
+ },
+ {
+  "text": "time to move on and keep going",
+  "target": "we-move",
+  "type": "paraphrase"
+ },
+ {
+  "text": "onto the next one, not letting it stop me",
+  "target": "we-move",
+  "type": "slang"
+ },
+ {
+  "text": "got rejected from that internship but I have two more interviews",
+  "target": "we-move",
+  "type": "context"
+ },
+ {
+  "text": "big brain move",
+  "target": "big-brain",
+  "type": "exact"
+ },
+ {
+  "text": "that's a really clever idea",
+  "target": "big-brain",
+  "type": "paraphrase"
+ },
+ {
+  "text": "genius level play, 200 iq",
+  "target": "big-brain",
+  "type": "slang"
+ },
+ {
+  "text": "what if we just split the project so each person writes one section",
+  "target": "big-brain",
+  "type": "context"
+ },
+ {
+  "text": "I'm heartbroken",
+  "target": "heartbroken",
+  "type": "exact"
+ },
+ {
+  "text": "she broke up with me and I'm devastated",
+  "target": "heartbroken",
+  "type": "paraphrase"
+ },
+ {
+  "text": "I got my heart stomped on fr",
+  "target": "heartbroken",
+  "type": "slang"
+ },
+ {
+  "text": "we were together for three years and he just ended it over text",
+  "target": "heartbroken",
+  "type": "context"
+ },
+ {
+  "text": "love y'all",
+  "target": "love-yall",
+  "type": "exact"
+ },
+ {
+  "text": "you guys mean so much to me",
+  "target": "love-yall",
+  "type": "paraphrase"
+ },
+ {
+  "text": "my besties fr, ily all",
+  "target": "love-yall",
+  "type": "slang"
+ },
+ {
+  "text": "thanks for the surprise birthday party everyone",
+  "target": "love-yall",
+  "type": "context"
+ },
+ {
+  "text": "omw",
+  "target": "omw",
+  "type": "exact"
+ },
+ {
+  "text": "I'm heading over right now",
+  "target": "omw",
+  "type": "paraphrase"
+ },
+ {
+  "text": "pulling up in 5",
+  "target": "omw",
+  "type": "slang"
+ },
+ {
+  "text": "leaving my dorm now, be there in ten",
+  "target": "omw",
+  "type": "context"
+ },
+ {
+  "text": "i cooked dinner for my family tonight",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "the chicken needs to be cooked for 40 more minutes",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "my phone is dead, i will text you when it charges",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "the plant on my desk is dead again",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "can you mow the grass this weekend",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "touch the screen twice to unlock it",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "the lifeguard put up a red flag at the beach",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "he lost a bet with his brother",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "the goat at the petting zoo tried to eat my sleeve",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "the ice cream is melting in the car",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "put the cap back on the marker",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "i am making green tea, do you want some",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "the clown at the birthday party was hired for two hours",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "i'm done with the laundry, it's in the dryer",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "we move into the new apartment on the first",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "the pizza place closes at 10 on weekdays",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "let's go over the slides before class",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "the brain scan results came back normal",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "midterm grades are posted on the portal",
+  "target": null,
+  "type": "none"
+ },
+ {
+  "text": "say the full address slowly so i can write it down",
+  "target": null,
+  "type": "none"
+ }
+]

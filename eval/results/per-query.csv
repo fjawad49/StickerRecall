@@ -1,0 +1,1045 @@
+method,type,text,target,top1,top2,top3,correct_top1,contaminated
+"exact-label",exact,"omg I'm dead this video",im-dead,im-dead,,,1,0
+"exact-label",paraphrase,"I can't stop laughing at this",im-dead,,,,0,0
+"exact-label",slang,"LMAOOO I'm wheezing",im-dead,,,,0,0
+"exact-label",context,"did you see what he did at the party last night hahahaha",im-dead,,,,0,0
+"exact-label",exact,"bro you're cooked",youre-cooked,youre-cooked,,,1,0
+"exact-label",paraphrase,"it's over for you",youre-cooked,,,,0,1
+"exact-label",slang,"you're so finished lol, no coming back from that",youre-cooked,,,,0,0
+"exact-label",context,"the final is tomorrow and you haven't opened the textbook?",youre-cooked,,,,0,0
+"exact-label",exact,"bet see you there",bet,bet,,,1,0
+"exact-label",paraphrase,"okay sounds good to me",bet,,,,0,0
+"exact-label",slang,"say no more, I'm down",bet,,,,0,0
+"exact-label",context,"yeah 7 at the library works for me",bet,,,,0,0
+"exact-label",exact,"honestly that album was mid",mid,mid,,,1,0
+"exact-label",paraphrase,"that movie was so average",mid,,,,0,0
+"exact-label",slang,"it was aight, nothing special",mid,,,,0,0
+"exact-label",context,"everyone hyped that restaurant up but the food was just okay",mid,,,,0,0
+"exact-label",exact,"go touch grass",touch-grass,touch-grass,,,1,0
+"exact-label",paraphrase,"you need to log off and go outside",touch-grass,,,,0,0
+"exact-label",slang,"you're way too chronically online",touch-grass,,,,0,0
+"exact-label",context,"you've been on twitter arguing with strangers for 6 hours",touch-grass,,,,0,0
+"exact-label",exact,"no cap that was the best burger ever",no-cap,no-cap,,,1,0
+"exact-label",paraphrase,"I swear I'm telling the truth",no-cap,,,,0,0
+"exact-label",slang,"deadass fr fr",no-cap,,,,0,0
+"exact-label",context,"I'm being so serious right now, I'm not joking",no-cap,,,,0,0
+"exact-label",exact,"slay queen",slay,slay,,,1,0
+"exact-label",paraphrase,"you look absolutely amazing in that outfit",slay,,,,0,0
+"exact-label",slang,"you ate that up and left no crumbs",slay,,,,0,0
+"exact-label",context,"just got the job offer after that interview!!",slay,,,,0,0
+"exact-label",exact,"oh well it is what it is",it-is-what-it-is,it-is-what-it-is,,,1,0
+"exact-label",paraphrase,"nothing we can do about it now",it-is-what-it-is,,,,0,0
+"exact-label",slang,"welp. shrug",it-is-what-it-is,,,,0,0
+"exact-label",context,"my flight got cancelled again, guess I'm stuck here",it-is-what-it-is,,,,0,0
+"exact-label",exact,"literally crying rn",crying-rn,crying-rn,,,1,0
+"exact-label",paraphrase,"I'm so sad I'm in tears",crying-rn,,,,0,0
+"exact-label",slang,"I'm sobbing this is so sad",crying-rn,,,,0,0
+"exact-label",context,"the ending of that movie destroyed me emotionally",crying-rn,,,,0,0
+"exact-label",exact,"that's a huge red flag",red-flag,red-flag,,,1,0
+"exact-label",paraphrase,"that's a warning sign, stay away from him",red-flag,,,,0,0
+"exact-label",slang,"run bestie, he's sus",red-flag,,,,0,0
+"exact-label",context,"he still texts his ex every night and gets mad when I go out",red-flag,,,,0,0
+"exact-label",exact,"messi is the goat",the-goat,the-goat,,,1,0
+"exact-label",paraphrase,"best of all time, nobody comes close",the-goat,,,,0,0
+"exact-label",slang,"he's so goated",the-goat,,,,0,0
+"exact-label",context,"she just won her fifth championship in a row",the-goat,,,,0,0
+"exact-label",exact,"that's clown behavior",clown,clown,,,1,0
+"exact-label",paraphrase,"you're being ridiculous and making a fool of yourself",clown,,,,0,0
+"exact-label",slang,"you're such a goofy",clown,,,,0,0
+"exact-label",context,"he showed up to the wrong exam room and argued with the proctor",clown,,,,0,0
+"exact-label",exact,"I'm so done with this class",so-done,so-done,,,1,0
+"exact-label",paraphrase,"I'm exhausted and I give up",so-done,,,,0,0
+"exact-label",slang,"I can't anymore, I'm over it",so-done,,,,0,0
+"exact-label",context,"third all-nighter this week and the code still doesn't compile",so-done,,,,0,0
+"exact-label",exact,"spill the tea",spill-tea,spill-tea,,,1,0
+"exact-label",paraphrase,"tell me everything that happened",spill-tea,,,,0,0
+"exact-label",slang,"wait what's the gossip, I need details",spill-tea,,,,0,0
+"exact-label",context,"wait what happened with sarah and mike??",spill-tea,,,,0,0
+"exact-label",exact,"pizza night anyone?",pizza-night,pizza-night,,,1,0
+"exact-label",paraphrase,"want to grab dinner together tonight",pizza-night,,,,0,0
+"exact-label",slang,"who's tryna get food rn",pizza-night,,,,0,0
+"exact-label",context,"I'm starving and don't want to cook",pizza-night,,,,0,0
+"exact-label",exact,"let's go!!",lets-go,lets-go,,,1,0
+"exact-label",paraphrase,"yes!! I'm so excited for you",lets-go,,,,0,0
+"exact-label",slang,"W W W huge dub",lets-go,,,,0,0
+"exact-label",context,"we just won the game in overtime",lets-go,,,,0,0
+"exact-label",exact,"I'm melting from embarrassment",melting,melting,,,1,0
+"exact-label",paraphrase,"this is so awkward I want to disappear",melting,,,,0,0
+"exact-label",slang,"the cringe is unbearable",melting,,,,0,0
+"exact-label",context,"I just waved at someone who was waving at the person behind me",melting,,,,0,0
+"exact-label",exact,"thank you so much!",thank-you,thank-you,,,1,0
+"exact-label",paraphrase,"I really appreciate your help",thank-you,,,,0,0
+"exact-label",slang,"tysm you're a lifesaver",thank-you,,,,0,0
+"exact-label",context,"you covered my shift so I could go to the concert",thank-you,,,,0,0
+"exact-label",exact,"say less",say-less,say-less,,,1,1
+"exact-label",paraphrase,"you don't need to explain, I'm in",say-less,,,,0,0
+"exact-label",slang,"already on it, no need to convince me",say-less,,,,0,0
+"exact-label",context,"free food in the student center?? I'm there",say-less,,,,0,0
+"exact-label",exact,"didn't get it but we move",we-move,we-move,,,1,0
+"exact-label",paraphrase,"time to move on and keep going",we-move,,,,0,0
+"exact-label",slang,"onto the next one, not letting it stop me",we-move,,,,0,0
+"exact-label",context,"got rejected from that internship but I have two more interviews",we-move,,,,0,0
+"exact-label",exact,"big brain move",big-brain,big-brain,,,1,0
+"exact-label",paraphrase,"that's a really clever idea",big-brain,,,,0,0
+"exact-label",slang,"genius level play, 200 iq",big-brain,,,,0,0
+"exact-label",context,"what if we just split the project so each person writes one section",big-brain,,,,0,0
+"exact-label",exact,"I'm heartbroken",heartbroken,heartbroken,,,1,0
+"exact-label",paraphrase,"she broke up with me and I'm devastated",heartbroken,,,,0,0
+"exact-label",slang,"I got my heart stomped on fr",heartbroken,,,,0,0
+"exact-label",context,"we were together for three years and he just ended it over text",heartbroken,,,,0,0
+"exact-label",exact,"love y'all",love-yall,love-yall,,,1,0
+"exact-label",paraphrase,"you guys mean so much to me",love-yall,,,,0,0
+"exact-label",slang,"my besties fr, ily all",love-yall,,,,0,0
+"exact-label",context,"thanks for the surprise birthday party everyone",love-yall,,,,0,0
+"exact-label",exact,"omw",omw,omw,,,1,0
+"exact-label",paraphrase,"I'm heading over right now",omw,,,,0,0
+"exact-label",slang,"pulling up in 5",omw,,,,0,1
+"exact-label",context,"leaving my dorm now, be there in ten",omw,,,,0,0
+"exact-label",none,"i cooked dinner for my family tonight",,,,,0,0
+"exact-label",none,"the chicken needs to be cooked for 40 more minutes",,,,,0,0
+"exact-label",none,"my phone is dead, i will text you when it charges",,,,,0,0
+"exact-label",none,"the plant on my desk is dead again",,,,,0,0
+"exact-label",none,"can you mow the grass this weekend",,,,,0,0
+"exact-label",none,"touch the screen twice to unlock it",,,,,0,0
+"exact-label",none,"the lifeguard put up a red flag at the beach",,red-flag,,,0,0
+"exact-label",none,"he lost a bet with his brother",,bet,,,0,0
+"exact-label",none,"the goat at the petting zoo tried to eat my sleeve",,the-goat,,,0,0
+"exact-label",none,"the ice cream is melting in the car",,melting,,,0,0
+"exact-label",none,"put the cap back on the marker",,,,,0,0
+"exact-label",none,"i am making green tea, do you want some",,,,,0,0
+"exact-label",none,"the clown at the birthday party was hired for two hours",,,,,0,0
+"exact-label",none,"i'm done with the laundry, it's in the dryer",,,,,0,0
+"exact-label",none,"we move into the new apartment on the first",,we-move,,,0,0
+"exact-label",none,"the pizza place closes at 10 on weekdays",,,,,0,0
+"exact-label",none,"let's go over the slides before class",,lets-go,,,0,0
+"exact-label",none,"the brain scan results came back normal",,,,,0,0
+"exact-label",none,"midterm grades are posted on the portal",,,,,0,0
+"exact-label",none,"say the full address slowly so i can write it down",,,,,0,0
+"semantic",exact,"omg I'm dead this video",im-dead,im-dead,omw,youre-cooked,1,0
+"semantic",paraphrase,"I can't stop laughing at this",im-dead,omw,im-dead,crying-rn,0,0
+"semantic",slang,"LMAOOO I'm wheezing",im-dead,omw,crying-rn,youre-cooked,0,0
+"semantic",context,"did you see what he did at the party last night hahahaha",im-dead,pizza-night,omw,clown,0,0
+"semantic",exact,"bro you're cooked",youre-cooked,youre-cooked,im-dead,melting,1,0
+"semantic",paraphrase,"it's over for you",youre-cooked,lets-go,so-done,heartbroken,0,1
+"semantic",slang,"you're so finished lol, no coming back from that",youre-cooked,so-done,lets-go,thank-you,0,0
+"semantic",context,"the final is tomorrow and you haven't opened the textbook?",youre-cooked,thank-you,mid,no-cap,0,0
+"semantic",exact,"bet see you there",bet,bet,lets-go,im-dead,1,0
+"semantic",paraphrase,"okay sounds good to me",bet,lets-go,it-is-what-it-is,so-done,0,0
+"semantic",slang,"say no more, I'm down",bet,say-less,lets-go,so-done,0,0
+"semantic",context,"yeah 7 at the library works for me",bet,thank-you,im-dead,no-cap,0,0
+"semantic",exact,"honestly that album was mid",mid,mid,love-yall,the-goat,1,0
+"semantic",paraphrase,"that movie was so average",mid,pizza-night,big-brain,crying-rn,0,0
+"semantic",slang,"it was aight, nothing special",mid,melting,red-flag,no-cap,0,0
+"semantic",context,"everyone hyped that restaurant up but the food was just okay",mid,pizza-night,youre-cooked,omw,0,0
+"semantic",exact,"go touch grass",touch-grass,touch-grass,red-flag,spill-tea,1,0
+"semantic",paraphrase,"you need to log off and go outside",touch-grass,im-dead,thank-you,youre-cooked,0,0
+"semantic",slang,"you're way too chronically online",touch-grass,im-dead,so-done,youre-cooked,0,0
+"semantic",context,"you've been on twitter arguing with strangers for 6 hours",touch-grass,youre-cooked,crying-rn,pizza-night,0,0
+"semantic",exact,"no cap that was the best burger ever",no-cap,no-cap,youre-cooked,pizza-night,1,0
+"semantic",paraphrase,"I swear I'm telling the truth",no-cap,crying-rn,im-dead,it-is-what-it-is,0,0
+"semantic",slang,"deadass fr fr",no-cap,mid,im-dead,omw,0,0
+"semantic",context,"I'm being so serious right now, I'm not joking",no-cap,youre-cooked,im-dead,crying-rn,0,0
+"semantic",exact,"slay queen",slay,slay,the-goat,crying-rn,1,0
+"semantic",paraphrase,"you look absolutely amazing in that outfit",slay,thank-you,omw,love-yall,0,0
+"semantic",slang,"you ate that up and left no crumbs",slay,youre-cooked,im-dead,touch-grass,0,0
+"semantic",context,"just got the job offer after that interview!!",slay,thank-you,no-cap,bet,0,0
+"semantic",exact,"oh well it is what it is",it-is-what-it-is,it-is-what-it-is,omw,thank-you,1,0
+"semantic",paraphrase,"nothing we can do about it now",it-is-what-it-is,lets-go,we-move,red-flag,0,0
+"semantic",slang,"welp. shrug",it-is-what-it-is,no-cap,red-flag,crying-rn,0,0
+"semantic",context,"my flight got cancelled again, guess I'm stuck here",it-is-what-it-is,lets-go,so-done,im-dead,0,0
+"semantic",exact,"literally crying rn",crying-rn,crying-rn,heartbroken,melting,1,0
+"semantic",paraphrase,"I'm so sad I'm in tears",crying-rn,crying-rn,heartbroken,im-dead,1,0
+"semantic",slang,"I'm sobbing this is so sad",crying-rn,crying-rn,heartbroken,so-done,1,0
+"semantic",context,"the ending of that movie destroyed me emotionally",crying-rn,heartbroken,crying-rn,pizza-night,0,0
+"semantic",exact,"that's a huge red flag",red-flag,red-flag,big-brain,youre-cooked,1,0
+"semantic",paraphrase,"that's a warning sign, stay away from him",red-flag,say-less,heartbroken,crying-rn,0,0
+"semantic",slang,"run bestie, he's sus",red-flag,slay,youre-cooked,it-is-what-it-is,0,0
+"semantic",context,"he still texts his ex every night and gets mad when I go out",red-flag,heartbroken,lets-go,say-less,0,0
+"semantic",exact,"messi is the goat",the-goat,the-goat,no-cap,mid,1,0
+"semantic",paraphrase,"best of all time, nobody comes close",the-goat,say-less,lets-go,no-cap,0,0
+"semantic",slang,"he's so goated",the-goat,the-goat,so-done,youre-cooked,1,0
+"semantic",context,"she just won her fifth championship in a row",the-goat,lets-go,mid,bet,0,0
+"semantic",exact,"that's clown behavior",clown,clown,big-brain,slay,1,0
+"semantic",paraphrase,"you're being ridiculous and making a fool of yourself",clown,it-is-what-it-is,clown,bet,0,0
+"semantic",slang,"you're such a goofy",clown,so-done,omw,love-yall,0,0
+"semantic",context,"he showed up to the wrong exam room and argued with the proctor",clown,spill-tea,clown,crying-rn,0,0
+"semantic",exact,"I'm so done with this class",so-done,so-done,it-is-what-it-is,lets-go,1,0
+"semantic",paraphrase,"I'm exhausted and I give up",so-done,so-done,im-dead,lets-go,1,0
+"semantic",slang,"I can't anymore, I'm over it",so-done,so-done,lets-go,heartbroken,1,0
+"semantic",context,"third all-nighter this week and the code still doesn't compile",so-done,pizza-night,so-done,omw,0,0
+"semantic",exact,"spill the tea",spill-tea,spill-tea,crying-rn,slay,1,0
+"semantic",paraphrase,"tell me everything that happened",spill-tea,crying-rn,heartbroken,omw,0,0
+"semantic",slang,"wait what's the gossip, I need details",spill-tea,it-is-what-it-is,omw,heartbroken,0,0
+"semantic",context,"wait what happened with sarah and mike??",spill-tea,we-move,lets-go,love-yall,0,0
+"semantic",exact,"pizza night anyone?",pizza-night,pizza-night,youre-cooked,love-yall,1,0
+"semantic",paraphrase,"want to grab dinner together tonight",pizza-night,pizza-night,youre-cooked,we-move,1,0
+"semantic",slang,"who's tryna get food rn",pizza-night,youre-cooked,pizza-night,crying-rn,0,0
+"semantic",context,"I'm starving and don't want to cook",pizza-night,youre-cooked,pizza-night,im-dead,0,0
+"semantic",exact,"let's go!!",lets-go,lets-go,so-done,love-yall,1,0
+"semantic",paraphrase,"yes!! I'm so excited for you",lets-go,so-done,love-yall,thank-you,0,0
+"semantic",slang,"W W W huge dub",lets-go,big-brain,love-yall,crying-rn,0,0
+"semantic",context,"we just won the game in overtime",lets-go,we-move,lets-go,love-yall,0,0
+"semantic",exact,"I'm melting from embarrassment",melting,melting,crying-rn,youre-cooked,1,0
+"semantic",paraphrase,"this is so awkward I want to disappear",melting,so-done,crying-rn,we-move,0,0
+"semantic",slang,"the cringe is unbearable",melting,crying-rn,it-is-what-it-is,clown,0,0
+"semantic",context,"I just waved at someone who was waving at the person behind me",melting,touch-grass,omw,heartbroken,0,0
+"semantic",exact,"thank you so much!",thank-you,thank-you,so-done,lets-go,1,0
+"semantic",paraphrase,"I really appreciate your help",thank-you,so-done,thank-you,heartbroken,0,0
+"semantic",slang,"tysm you're a lifesaver",thank-you,thank-you,omw,love-yall,1,0
+"semantic",context,"you covered my shift so I could go to the concert",thank-you,pizza-night,omw,so-done,0,0
+"semantic",exact,"say less",say-less,say-less,bet,lets-go,1,1
+"semantic",paraphrase,"you don't need to explain, I'm in",say-less,lets-go,so-done,youre-cooked,0,0
+"semantic",slang,"already on it, no need to convince me",say-less,youre-cooked,im-dead,lets-go,0,0
+"semantic",context,"free food in the student center?? I'm there",say-less,so-done,lets-go,im-dead,0,0
+"semantic",exact,"didn't get it but we move",we-move,we-move,red-flag,love-yall,1,0
+"semantic",paraphrase,"time to move on and keep going",we-move,lets-go,heartbroken,crying-rn,0,0
+"semantic",slang,"onto the next one, not letting it stop me",we-move,spill-tea,crying-rn,lets-go,0,0
+"semantic",context,"got rejected from that internship but I have two more interviews",we-move,say-less,heartbroken,crying-rn,0,0
+"semantic",exact,"big brain move",big-brain,big-brain,we-move,clown,1,0
+"semantic",paraphrase,"that's a really clever idea",big-brain,so-done,bet,omw,0,0
+"semantic",slang,"genius level play, 200 iq",big-brain,big-brain,mid,clown,1,0
+"semantic",context,"what if we just split the project so each person writes one section",big-brain,big-brain,we-move,so-done,1,0
+"semantic",exact,"I'm heartbroken",heartbroken,heartbroken,crying-rn,so-done,1,0
+"semantic",paraphrase,"she broke up with me and I'm devastated",heartbroken,heartbroken,crying-rn,im-dead,1,0
+"semantic",slang,"I got my heart stomped on fr",heartbroken,heartbroken,crying-rn,love-yall,1,0
+"semantic",context,"we were together for three years and he just ended it over text",heartbroken,heartbroken,lets-go,say-less,1,0
+"semantic",exact,"love y'all",love-yall,love-yall,lets-go,so-done,1,0
+"semantic",paraphrase,"you guys mean so much to me",love-yall,love-yall,say-less,so-done,1,0
+"semantic",slang,"my besties fr, ily all",love-yall,love-yall,slay,so-done,1,0
+"semantic",context,"thanks for the surprise birthday party everyone",love-yall,thank-you,pizza-night,love-yall,0,0
+"semantic",exact,"omw",omw,omw,thank-you,bet,1,0
+"semantic",paraphrase,"I'm heading over right now",omw,lets-go,so-done,im-dead,0,0
+"semantic",slang,"pulling up in 5",omw,we-move,bet,mid,0,1
+"semantic",context,"leaving my dorm now, be there in ten",omw,lets-go,we-move,so-done,0,0
+"semantic",none,"i cooked dinner for my family tonight",,youre-cooked,pizza-night,love-yall,0,0
+"semantic",none,"the chicken needs to be cooked for 40 more minutes",,youre-cooked,pizza-night,melting,0,0
+"semantic",none,"my phone is dead, i will text you when it charges",,im-dead,lets-go,touch-grass,0,0
+"semantic",none,"the plant on my desk is dead again",,im-dead,touch-grass,so-done,0,0
+"semantic",none,"can you mow the grass this weekend",,touch-grass,slay,pizza-night,0,0
+"semantic",none,"touch the screen twice to unlock it",,touch-grass,spill-tea,im-dead,0,0
+"semantic",none,"the lifeguard put up a red flag at the beach",,red-flag,touch-grass,the-goat,0,0
+"semantic",none,"he lost a bet with his brother",,bet,melting,the-goat,0,0
+"semantic",none,"the goat at the petting zoo tried to eat my sleeve",,the-goat,youre-cooked,omw,0,0
+"semantic",none,"the ice cream is melting in the car",,melting,crying-rn,the-goat,0,0
+"semantic",none,"put the cap back on the marker",,no-cap,red-flag,spill-tea,0,0
+"semantic",none,"i am making green tea, do you want some",,spill-tea,youre-cooked,im-dead,0,0
+"semantic",none,"the clown at the birthday party was hired for two hours",,clown,pizza-night,big-brain,0,0
+"semantic",none,"i'm done with the laundry, it's in the dryer",,youre-cooked,im-dead,spill-tea,0,0
+"semantic",none,"we move into the new apartment on the first",,we-move,pizza-night,thank-you,0,0
+"semantic",none,"the pizza place closes at 10 on weekdays",,pizza-night,lets-go,no-cap,0,0
+"semantic",none,"let's go over the slides before class",,melting,slay,we-move,0,0
+"semantic",none,"the brain scan results came back normal",,big-brain,clown,lets-go,0,0
+"semantic",none,"midterm grades are posted on the portal",,mid,thank-you,crying-rn,0,0
+"semantic",none,"say the full address slowly so i can write it down",,say-less,omw,thank-you,0,0
+"semantic+lexicon",exact,"omg I'm dead this video",im-dead,im-dead,crying-rn,youre-cooked,1,0
+"semantic+lexicon",paraphrase,"I can't stop laughing at this",im-dead,im-dead,crying-rn,youre-cooked,1,0
+"semantic+lexicon",slang,"LMAOOO I'm wheezing",im-dead,im-dead,crying-rn,youre-cooked,1,0
+"semantic+lexicon",context,"did you see what he did at the party last night hahahaha",im-dead,clown,pizza-night,spill-tea,0,0
+"semantic+lexicon",exact,"bro you're cooked",youre-cooked,youre-cooked,im-dead,crying-rn,1,0
+"semantic+lexicon",paraphrase,"it's over for you",youre-cooked,heartbroken,lets-go,we-move,0,1
+"semantic+lexicon",slang,"you're so finished lol, no coming back from that",youre-cooked,im-dead,crying-rn,so-done,0,0
+"semantic+lexicon",context,"the final is tomorrow and you haven't opened the textbook?",youre-cooked,thank-you,im-dead,crying-rn,0,0
+"semantic+lexicon",exact,"bet see you there",bet,bet,omw,lets-go,1,0
+"semantic+lexicon",paraphrase,"okay sounds good to me",bet,bet,omw,lets-go,1,0
+"semantic+lexicon",slang,"say no more, I'm down",bet,lets-go,so-done,say-less,0,0
+"semantic+lexicon",context,"yeah 7 at the library works for me",bet,thank-you,omw,bet,0,0
+"semantic+lexicon",exact,"honestly that album was mid",mid,mid,the-goat,slay,1,0
+"semantic+lexicon",paraphrase,"that movie was so average",mid,mid,pizza-night,slay,1,0
+"semantic+lexicon",slang,"it was aight, nothing special",mid,slay,melting,pizza-night,0,0
+"semantic+lexicon",context,"everyone hyped that restaurant up but the food was just okay",mid,youre-cooked,pizza-night,slay,0,0
+"semantic+lexicon",exact,"go touch grass",touch-grass,touch-grass,omw,so-done,1,0
+"semantic+lexicon",paraphrase,"you need to log off and go outside",touch-grass,touch-grass,thank-you,omw,1,0
+"semantic+lexicon",slang,"you're way too chronically online",touch-grass,touch-grass,youre-cooked,im-dead,1,0
+"semantic+lexicon",context,"you've been on twitter arguing with strangers for 6 hours",touch-grass,im-dead,pizza-night,crying-rn,0,0
+"semantic+lexicon",exact,"no cap that was the best burger ever",no-cap,no-cap,the-goat,youre-cooked,1,0
+"semantic+lexicon",paraphrase,"I swear I'm telling the truth",no-cap,spill-tea,im-dead,it-is-what-it-is,0,0
+"semantic+lexicon",slang,"deadass fr fr",no-cap,im-dead,no-cap,crying-rn,0,0
+"semantic+lexicon",context,"I'm being so serious right now, I'm not joking",no-cap,im-dead,crying-rn,clown,0,0
+"semantic+lexicon",exact,"slay queen",slay,slay,the-goat,thank-you,1,0
+"semantic+lexicon",paraphrase,"you look absolutely amazing in that outfit",slay,thank-you,slay,love-yall,0,0
+"semantic+lexicon",slang,"you ate that up and left no crumbs",slay,youre-cooked,im-dead,thank-you,0,0
+"semantic+lexicon",context,"just got the job offer after that interview!!",slay,thank-you,no-cap,bet,0,0
+"semantic+lexicon",exact,"oh well it is what it is",it-is-what-it-is,it-is-what-it-is,bet,omw,1,0
+"semantic+lexicon",paraphrase,"nothing we can do about it now",it-is-what-it-is,lets-go,we-move,red-flag,0,0
+"semantic+lexicon",slang,"welp. shrug",it-is-what-it-is,no-cap,im-dead,heartbroken,0,0
+"semantic+lexicon",context,"my flight got cancelled again, guess I'm stuck here",it-is-what-it-is,lets-go,so-done,we-move,0,0
+"semantic+lexicon",exact,"literally crying rn",crying-rn,crying-rn,im-dead,heartbroken,1,0
+"semantic+lexicon",paraphrase,"I'm so sad I'm in tears",crying-rn,crying-rn,im-dead,heartbroken,1,0
+"semantic+lexicon",slang,"I'm sobbing this is so sad",crying-rn,heartbroken,crying-rn,im-dead,0,0
+"semantic+lexicon",context,"the ending of that movie destroyed me emotionally",crying-rn,heartbroken,crying-rn,youre-cooked,0,0
+"semantic+lexicon",exact,"that's a huge red flag",red-flag,red-flag,youre-cooked,im-dead,1,0
+"semantic+lexicon",paraphrase,"that's a warning sign, stay away from him",red-flag,red-flag,we-move,heartbroken,1,0
+"semantic+lexicon",slang,"run bestie, he's sus",red-flag,clown,spill-tea,slay,0,0
+"semantic+lexicon",context,"he still texts his ex every night and gets mad when I go out",red-flag,heartbroken,we-move,lets-go,0,0
+"semantic+lexicon",exact,"messi is the goat",the-goat,the-goat,mid,love-yall,1,0
+"semantic+lexicon",paraphrase,"best of all time, nobody comes close",the-goat,the-goat,lets-go,mid,1,0
+"semantic+lexicon",slang,"he's so goated",the-goat,the-goat,slay,love-yall,1,0
+"semantic+lexicon",context,"she just won her fifth championship in a row",the-goat,lets-go,no-cap,mid,0,0
+"semantic+lexicon",exact,"that's clown behavior",clown,clown,im-dead,big-brain,1,0
+"semantic+lexicon",paraphrase,"you're being ridiculous and making a fool of yourself",clown,clown,it-is-what-it-is,youre-cooked,1,0
+"semantic+lexicon",slang,"you're such a goofy",clown,so-done,love-yall,clown,0,0
+"semantic+lexicon",context,"he showed up to the wrong exam room and argued with the proctor",clown,clown,spill-tea,crying-rn,1,0
+"semantic+lexicon",exact,"I'm so done with this class",so-done,so-done,it-is-what-it-is,lets-go,1,0
+"semantic+lexicon",paraphrase,"I'm exhausted and I give up",so-done,so-done,lets-go,im-dead,1,0
+"semantic+lexicon",slang,"I can't anymore, I'm over it",so-done,so-done,lets-go,heartbroken,1,0
+"semantic+lexicon",context,"third all-nighter this week and the code still doesn't compile",so-done,pizza-night,red-flag,so-done,0,0
+"semantic+lexicon",exact,"spill the tea",spill-tea,spill-tea,crying-rn,we-move,1,0
+"semantic+lexicon",paraphrase,"tell me everything that happened",spill-tea,heartbroken,spill-tea,crying-rn,0,0
+"semantic+lexicon",slang,"wait what's the gossip, I need details",spill-tea,spill-tea,it-is-what-it-is,heartbroken,1,0
+"semantic+lexicon",context,"wait what happened with sarah and mike??",spill-tea,spill-tea,im-dead,lets-go,1,0
+"semantic+lexicon",exact,"pizza night anyone?",pizza-night,pizza-night,love-yall,lets-go,1,0
+"semantic+lexicon",paraphrase,"want to grab dinner together tonight",pizza-night,pizza-night,youre-cooked,love-yall,1,0
+"semantic+lexicon",slang,"who's tryna get food rn",pizza-night,youre-cooked,pizza-night,crying-rn,0,0
+"semantic+lexicon",context,"I'm starving and don't want to cook",pizza-night,youre-cooked,pizza-night,im-dead,0,0
+"semantic+lexicon",exact,"let's go!!",lets-go,lets-go,so-done,we-move,1,0
+"semantic+lexicon",paraphrase,"yes!! I'm so excited for you",lets-go,so-done,love-yall,thank-you,0,0
+"semantic+lexicon",slang,"W W W huge dub",lets-go,big-brain,the-goat,we-move,0,0
+"semantic+lexicon",context,"we just won the game in overtime",lets-go,lets-go,love-yall,heartbroken,1,0
+"semantic+lexicon",exact,"I'm melting from embarrassment",melting,melting,crying-rn,im-dead,1,0
+"semantic+lexicon",paraphrase,"this is so awkward I want to disappear",melting,we-move,say-less,spill-tea,0,0
+"semantic+lexicon",slang,"the cringe is unbearable",melting,crying-rn,clown,it-is-what-it-is,0,0
+"semantic+lexicon",context,"I just waved at someone who was waving at the person behind me",melting,crying-rn,red-flag,im-dead,0,0
+"semantic+lexicon",exact,"thank you so much!",thank-you,thank-you,so-done,omw,1,0
+"semantic+lexicon",paraphrase,"I really appreciate your help",thank-you,so-done,thank-you,heartbroken,0,0
+"semantic+lexicon",slang,"tysm you're a lifesaver",thank-you,thank-you,omw,love-yall,1,0
+"semantic+lexicon",context,"you covered my shift so I could go to the concert",thank-you,pizza-night,omw,spill-tea,0,0
+"semantic+lexicon",exact,"say less",say-less,say-less,spill-tea,we-move,1,1
+"semantic+lexicon",paraphrase,"you don't need to explain, I'm in",say-less,say-less,lets-go,so-done,1,0
+"semantic+lexicon",slang,"already on it, no need to convince me",say-less,lets-go,bet,im-dead,0,0
+"semantic+lexicon",context,"free food in the student center?? I'm there",say-less,so-done,lets-go,omw,0,0
+"semantic+lexicon",exact,"didn't get it but we move",we-move,we-move,lets-go,heartbroken,1,0
+"semantic+lexicon",paraphrase,"time to move on and keep going",we-move,we-move,lets-go,heartbroken,1,0
+"semantic+lexicon",slang,"onto the next one, not letting it stop me",we-move,we-move,omw,spill-tea,1,0
+"semantic+lexicon",context,"got rejected from that internship but I have two more interviews",we-move,say-less,heartbroken,so-done,0,0
+"semantic+lexicon",exact,"big brain move",big-brain,big-brain,we-move,clown,1,0
+"semantic+lexicon",paraphrase,"that's a really clever idea",big-brain,big-brain,so-done,im-dead,1,0
+"semantic+lexicon",slang,"genius level play, 200 iq",big-brain,big-brain,clown,mid,1,0
+"semantic+lexicon",context,"what if we just split the project so each person writes one section",big-brain,big-brain,youre-cooked,so-done,1,0
+"semantic+lexicon",exact,"I'm heartbroken",heartbroken,heartbroken,so-done,lets-go,1,0
+"semantic+lexicon",paraphrase,"she broke up with me and I'm devastated",heartbroken,heartbroken,crying-rn,im-dead,1,0
+"semantic+lexicon",slang,"I got my heart stomped on fr",heartbroken,heartbroken,crying-rn,we-move,1,0
+"semantic+lexicon",context,"we were together for three years and he just ended it over text",heartbroken,heartbroken,we-move,lets-go,1,0
+"semantic+lexicon",exact,"love y'all",love-yall,love-yall,lets-go,so-done,1,0
+"semantic+lexicon",paraphrase,"you guys mean so much to me",love-yall,love-yall,so-done,it-is-what-it-is,1,0
+"semantic+lexicon",slang,"my besties fr, ily all",love-yall,love-yall,so-done,omw,1,0
+"semantic+lexicon",context,"thanks for the surprise birthday party everyone",love-yall,thank-you,omw,pizza-night,0,0
+"semantic+lexicon",exact,"omw",omw,omw,so-done,lets-go,1,0
+"semantic+lexicon",paraphrase,"I'm heading over right now",omw,omw,lets-go,so-done,1,0
+"semantic+lexicon",slang,"pulling up in 5",omw,melting,we-move,love-yall,0,1
+"semantic+lexicon",context,"leaving my dorm now, be there in ten",omw,lets-go,omw,say-less,0,0
+"semantic+lexicon",none,"i cooked dinner for my family tonight",,youre-cooked,pizza-night,im-dead,0,0
+"semantic+lexicon",none,"the chicken needs to be cooked for 40 more minutes",,youre-cooked,red-flag,big-brain,0,0
+"semantic+lexicon",none,"my phone is dead, i will text you when it charges",,im-dead,touch-grass,crying-rn,0,0
+"semantic+lexicon",none,"the plant on my desk is dead again",,im-dead,crying-rn,touch-grass,0,0
+"semantic+lexicon",none,"can you mow the grass this weekend",,touch-grass,pizza-night,lets-go,0,0
+"semantic+lexicon",none,"touch the screen twice to unlock it",,touch-grass,spill-tea,so-done,0,0
+"semantic+lexicon",none,"the lifeguard put up a red flag at the beach",,red-flag,clown,touch-grass,0,0
+"semantic+lexicon",none,"he lost a bet with his brother",,bet,lets-go,im-dead,0,0
+"semantic+lexicon",none,"the goat at the petting zoo tried to eat my sleeve",,the-goat,youre-cooked,im-dead,0,0
+"semantic+lexicon",none,"the ice cream is melting in the car",,melting,youre-cooked,crying-rn,0,0
+"semantic+lexicon",none,"put the cap back on the marker",,no-cap,red-flag,so-done,0,0
+"semantic+lexicon",none,"i am making green tea, do you want some",,spill-tea,touch-grass,omw,0,0
+"semantic+lexicon",none,"the clown at the birthday party was hired for two hours",,clown,big-brain,pizza-night,0,0
+"semantic+lexicon",none,"i'm done with the laundry, it's in the dryer",,spill-tea,omw,youre-cooked,0,0
+"semantic+lexicon",none,"we move into the new apartment on the first",,we-move,omw,heartbroken,0,0
+"semantic+lexicon",none,"the pizza place closes at 10 on weekdays",,pizza-night,omw,lets-go,0,0
+"semantic+lexicon",none,"let's go over the slides before class",,say-less,melting,we-move,0,0
+"semantic+lexicon",none,"the brain scan results came back normal",,big-brain,red-flag,clown,0,0
+"semantic+lexicon",none,"midterm grades are posted on the portal",,mid,thank-you,big-brain,0,0
+"semantic+lexicon",none,"say the full address slowly so i can write it down",,say-less,touch-grass,omw,0,0
+"semantic+meaning",exact,"omg I'm dead this video",im-dead,im-dead,omw,youre-cooked,1,0
+"semantic+meaning",paraphrase,"I can't stop laughing at this",im-dead,im-dead,no-cap,omw,1,0
+"semantic+meaning",slang,"LMAOOO I'm wheezing",im-dead,omw,crying-rn,clown,0,0
+"semantic+meaning",context,"did you see what he did at the party last night hahahaha",im-dead,spill-tea,im-dead,clown,0,0
+"semantic+meaning",exact,"bro you're cooked",youre-cooked,youre-cooked,im-dead,melting,1,0
+"semantic+meaning",paraphrase,"it's over for you",youre-cooked,lets-go,so-done,heartbroken,0,1
+"semantic+meaning",slang,"you're so finished lol, no coming back from that",youre-cooked,so-done,omw,youre-cooked,0,0
+"semantic+meaning",context,"the final is tomorrow and you haven't opened the textbook?",youre-cooked,say-less,crying-rn,thank-you,0,0
+"semantic+meaning",exact,"bet see you there",bet,bet,lets-go,im-dead,1,0
+"semantic+meaning",paraphrase,"okay sounds good to me",bet,bet,omw,touch-grass,1,0
+"semantic+meaning",slang,"say no more, I'm down",bet,say-less,lets-go,so-done,0,0
+"semantic+meaning",context,"yeah 7 at the library works for me",bet,thank-you,im-dead,no-cap,0,0
+"semantic+meaning",exact,"honestly that album was mid",mid,mid,the-goat,crying-rn,1,0
+"semantic+meaning",paraphrase,"that movie was so average",mid,mid,the-goat,pizza-night,1,0
+"semantic+meaning",slang,"it was aight, nothing special",mid,lets-go,spill-tea,melting,0,0
+"semantic+meaning",context,"everyone hyped that restaurant up but the food was just okay",mid,lets-go,pizza-night,youre-cooked,0,0
+"semantic+meaning",exact,"go touch grass",touch-grass,touch-grass,red-flag,spill-tea,1,0
+"semantic+meaning",paraphrase,"you need to log off and go outside",touch-grass,touch-grass,im-dead,youre-cooked,1,0
+"semantic+meaning",slang,"you're way too chronically online",touch-grass,touch-grass,im-dead,so-done,1,0
+"semantic+meaning",context,"you've been on twitter arguing with strangers for 6 hours",touch-grass,youre-cooked,im-dead,crying-rn,0,0
+"semantic+meaning",exact,"no cap that was the best burger ever",no-cap,no-cap,the-goat,youre-cooked,1,0
+"semantic+meaning",paraphrase,"I swear I'm telling the truth",no-cap,no-cap,crying-rn,im-dead,1,0
+"semantic+meaning",slang,"deadass fr fr",no-cap,mid,im-dead,omw,0,0
+"semantic+meaning",context,"I'm being so serious right now, I'm not joking",no-cap,no-cap,im-dead,clown,1,0
+"semantic+meaning",exact,"slay queen",slay,slay,the-goat,crying-rn,1,0
+"semantic+meaning",paraphrase,"you look absolutely amazing in that outfit",slay,slay,thank-you,omw,1,0
+"semantic+meaning",slang,"you ate that up and left no crumbs",slay,youre-cooked,im-dead,touch-grass,0,0
+"semantic+meaning",context,"just got the job offer after that interview!!",slay,slay,thank-you,lets-go,1,0
+"semantic+meaning",exact,"oh well it is what it is",it-is-what-it-is,it-is-what-it-is,omw,thank-you,1,0
+"semantic+meaning",paraphrase,"nothing we can do about it now",it-is-what-it-is,lets-go,spill-tea,we-move,0,0
+"semantic+meaning",slang,"welp. shrug",it-is-what-it-is,no-cap,red-flag,clown,0,0
+"semantic+meaning",context,"my flight got cancelled again, guess I'm stuck here",it-is-what-it-is,lets-go,so-done,touch-grass,0,0
+"semantic+meaning",exact,"literally crying rn",crying-rn,crying-rn,heartbroken,melting,1,0
+"semantic+meaning",paraphrase,"I'm so sad I'm in tears",crying-rn,crying-rn,heartbroken,im-dead,1,0
+"semantic+meaning",slang,"I'm sobbing this is so sad",crying-rn,crying-rn,heartbroken,so-done,1,0
+"semantic+meaning",context,"the ending of that movie destroyed me emotionally",crying-rn,crying-rn,heartbroken,melting,1,0
+"semantic+meaning",exact,"that's a huge red flag",red-flag,red-flag,big-brain,youre-cooked,1,0
+"semantic+meaning",paraphrase,"that's a warning sign, stay away from him",red-flag,red-flag,we-move,youre-cooked,1,0
+"semantic+meaning",slang,"run bestie, he's sus",red-flag,slay,the-goat,youre-cooked,0,0
+"semantic+meaning",context,"he still texts his ex every night and gets mad when I go out",red-flag,heartbroken,spill-tea,touch-grass,0,0
+"semantic+meaning",exact,"messi is the goat",the-goat,the-goat,no-cap,mid,1,0
+"semantic+meaning",paraphrase,"best of all time, nobody comes close",the-goat,the-goat,say-less,lets-go,1,0
+"semantic+meaning",slang,"he's so goated",the-goat,the-goat,so-done,youre-cooked,1,0
+"semantic+meaning",context,"she just won her fifth championship in a row",the-goat,spill-tea,lets-go,mid,0,0
+"semantic+meaning",exact,"that's clown behavior",clown,clown,im-dead,melting,1,0
+"semantic+meaning",paraphrase,"you're being ridiculous and making a fool of yourself",clown,clown,it-is-what-it-is,no-cap,1,0
+"semantic+meaning",slang,"you're such a goofy",clown,so-done,omw,love-yall,0,0
+"semantic+meaning",context,"he showed up to the wrong exam room and argued with the proctor",clown,spill-tea,clown,im-dead,0,0
+"semantic+meaning",exact,"I'm so done with this class",so-done,so-done,it-is-what-it-is,lets-go,1,0
+"semantic+meaning",paraphrase,"I'm exhausted and I give up",so-done,so-done,crying-rn,im-dead,1,0
+"semantic+meaning",slang,"I can't anymore, I'm over it",so-done,so-done,lets-go,heartbroken,1,0
+"semantic+meaning",context,"third all-nighter this week and the code still doesn't compile",so-done,pizza-night,so-done,crying-rn,0,0
+"semantic+meaning",exact,"spill the tea",spill-tea,spill-tea,crying-rn,slay,1,0
+"semantic+meaning",paraphrase,"tell me everything that happened",spill-tea,spill-tea,crying-rn,heartbroken,1,0
+"semantic+meaning",slang,"wait what's the gossip, I need details",spill-tea,spill-tea,say-less,it-is-what-it-is,1,0
+"semantic+meaning",context,"wait what happened with sarah and mike??",spill-tea,spill-tea,lets-go,we-move,1,0
+"semantic+meaning",exact,"pizza night anyone?",pizza-night,pizza-night,youre-cooked,love-yall,1,0
+"semantic+meaning",paraphrase,"want to grab dinner together tonight",pizza-night,pizza-night,love-yall,youre-cooked,1,0
+"semantic+meaning",slang,"who's tryna get food rn",pizza-night,pizza-night,youre-cooked,crying-rn,1,0
+"semantic+meaning",context,"I'm starving and don't want to cook",pizza-night,youre-cooked,pizza-night,so-done,0,0
+"semantic+meaning",exact,"let's go!!",lets-go,lets-go,so-done,love-yall,1,0
+"semantic+meaning",paraphrase,"yes!! I'm so excited for you",lets-go,lets-go,so-done,love-yall,1,0
+"semantic+meaning",slang,"W W W huge dub",lets-go,big-brain,love-yall,crying-rn,0,0
+"semantic+meaning",context,"we just won the game in overtime",lets-go,we-move,lets-go,love-yall,0,0
+"semantic+meaning",exact,"I'm melting from embarrassment",melting,melting,clown,crying-rn,1,0
+"semantic+meaning",paraphrase,"this is so awkward I want to disappear",melting,melting,clown,so-done,1,0
+"semantic+meaning",slang,"the cringe is unbearable",melting,im-dead,melting,clown,0,0
+"semantic+meaning",context,"I just waved at someone who was waving at the person behind me",melting,clown,melting,red-flag,0,0
+"semantic+meaning",exact,"thank you so much!",thank-you,thank-you,slay,so-done,1,0
+"semantic+meaning",paraphrase,"I really appreciate your help",thank-you,thank-you,so-done,say-less,1,0
+"semantic+meaning",slang,"tysm you're a lifesaver",thank-you,youre-cooked,thank-you,omw,0,0
+"semantic+meaning",context,"you covered my shift so I could go to the concert",thank-you,pizza-night,omw,so-done,0,0
+"semantic+meaning",exact,"say less",say-less,say-less,bet,lets-go,1,1
+"semantic+meaning",paraphrase,"you don't need to explain, I'm in",say-less,say-less,omw,lets-go,1,0
+"semantic+meaning",slang,"already on it, no need to convince me",say-less,say-less,bet,youre-cooked,1,0
+"semantic+meaning",context,"free food in the student center?? I'm there",say-less,so-done,lets-go,im-dead,0,0
+"semantic+meaning",exact,"didn't get it but we move",we-move,we-move,red-flag,love-yall,1,0
+"semantic+meaning",paraphrase,"time to move on and keep going",we-move,we-move,heartbroken,lets-go,1,0
+"semantic+meaning",slang,"onto the next one, not letting it stop me",we-move,we-move,spill-tea,crying-rn,1,0
+"semantic+meaning",context,"got rejected from that internship but I have two more interviews",we-move,say-less,slay,touch-grass,0,0
+"semantic+meaning",exact,"big brain move",big-brain,big-brain,we-move,clown,1,0
+"semantic+meaning",paraphrase,"that's a really clever idea",big-brain,big-brain,so-done,bet,1,0
+"semantic+meaning",slang,"genius level play, 200 iq",big-brain,big-brain,mid,clown,1,0
+"semantic+meaning",context,"what if we just split the project so each person writes one section",big-brain,big-brain,say-less,pizza-night,1,0
+"semantic+meaning",exact,"I'm heartbroken",heartbroken,heartbroken,crying-rn,so-done,1,0
+"semantic+meaning",paraphrase,"she broke up with me and I'm devastated",heartbroken,heartbroken,crying-rn,love-yall,1,0
+"semantic+meaning",slang,"I got my heart stomped on fr",heartbroken,heartbroken,crying-rn,love-yall,1,0
+"semantic+meaning",context,"we were together for three years and he just ended it over text",heartbroken,we-move,heartbroken,crying-rn,0,0
+"semantic+meaning",exact,"love y'all",love-yall,love-yall,lets-go,so-done,1,0
+"semantic+meaning",paraphrase,"you guys mean so much to me",love-yall,love-yall,no-cap,say-less,1,0
+"semantic+meaning",slang,"my besties fr, ily all",love-yall,love-yall,slay,so-done,1,0
+"semantic+meaning",context,"thanks for the surprise birthday party everyone",love-yall,lets-go,thank-you,pizza-night,0,0
+"semantic+meaning",exact,"omw",omw,omw,thank-you,bet,1,0
+"semantic+meaning",paraphrase,"I'm heading over right now",omw,omw,lets-go,bet,1,0
+"semantic+meaning",slang,"pulling up in 5",omw,we-move,so-done,bet,0,1
+"semantic+meaning",context,"leaving my dorm now, be there in ten",omw,omw,lets-go,we-move,1,0
+"semantic+meaning",none,"i cooked dinner for my family tonight",,youre-cooked,pizza-night,love-yall,0,0
+"semantic+meaning",none,"the chicken needs to be cooked for 40 more minutes",,youre-cooked,so-done,we-move,0,0
+"semantic+meaning",none,"my phone is dead, i will text you when it charges",,im-dead,lets-go,touch-grass,0,0
+"semantic+meaning",none,"the plant on my desk is dead again",,im-dead,touch-grass,so-done,0,0
+"semantic+meaning",none,"can you mow the grass this weekend",,touch-grass,slay,pizza-night,0,0
+"semantic+meaning",none,"touch the screen twice to unlock it",,touch-grass,spill-tea,we-move,0,0
+"semantic+meaning",none,"the lifeguard put up a red flag at the beach",,red-flag,touch-grass,the-goat,0,0
+"semantic+meaning",none,"he lost a bet with his brother",,bet,spill-tea,melting,0,0
+"semantic+meaning",none,"the goat at the petting zoo tried to eat my sleeve",,the-goat,youre-cooked,omw,0,0
+"semantic+meaning",none,"the ice cream is melting in the car",,melting,crying-rn,the-goat,0,0
+"semantic+meaning",none,"put the cap back on the marker",,no-cap,red-flag,spill-tea,0,0
+"semantic+meaning",none,"i am making green tea, do you want some",,spill-tea,omw,bet,0,0
+"semantic+meaning",none,"the clown at the birthday party was hired for two hours",,clown,im-dead,pizza-night,0,0
+"semantic+meaning",none,"i'm done with the laundry, it's in the dryer",,youre-cooked,im-dead,spill-tea,0,0
+"semantic+meaning",none,"we move into the new apartment on the first",,we-move,pizza-night,it-is-what-it-is,0,0
+"semantic+meaning",none,"the pizza place closes at 10 on weekdays",,pizza-night,lets-go,touch-grass,0,0
+"semantic+meaning",none,"let's go over the slides before class",,say-less,lets-go,melting,0,0
+"semantic+meaning",none,"the brain scan results came back normal",,big-brain,crying-rn,so-done,0,0
+"semantic+meaning",none,"midterm grades are posted on the portal",,mid,thank-you,say-less,0,0
+"semantic+meaning",none,"say the full address slowly so i can write it down",,say-less,omw,thank-you,0,0
+"semantic+meaning+lexicon",exact,"omg I'm dead this video",im-dead,im-dead,crying-rn,youre-cooked,1,0
+"semantic+meaning+lexicon",paraphrase,"I can't stop laughing at this",im-dead,im-dead,crying-rn,no-cap,1,0
+"semantic+meaning+lexicon",slang,"LMAOOO I'm wheezing",im-dead,im-dead,crying-rn,youre-cooked,1,0
+"semantic+meaning+lexicon",context,"did you see what he did at the party last night hahahaha",im-dead,spill-tea,im-dead,clown,0,0
+"semantic+meaning+lexicon",exact,"bro you're cooked",youre-cooked,youre-cooked,im-dead,crying-rn,1,0
+"semantic+meaning+lexicon",paraphrase,"it's over for you",youre-cooked,heartbroken,crying-rn,lets-go,0,1
+"semantic+meaning+lexicon",slang,"you're so finished lol, no coming back from that",youre-cooked,im-dead,crying-rn,omw,0,0
+"semantic+meaning+lexicon",context,"the final is tomorrow and you haven't opened the textbook?",youre-cooked,say-less,crying-rn,thank-you,0,0
+"semantic+meaning+lexicon",exact,"bet see you there",bet,bet,omw,lets-go,1,0
+"semantic+meaning+lexicon",paraphrase,"okay sounds good to me",bet,bet,omw,touch-grass,1,0
+"semantic+meaning+lexicon",slang,"say no more, I'm down",bet,lets-go,so-done,say-less,0,0
+"semantic+meaning+lexicon",context,"yeah 7 at the library works for me",bet,thank-you,omw,bet,0,0
+"semantic+meaning+lexicon",exact,"honestly that album was mid",mid,mid,the-goat,crying-rn,1,0
+"semantic+meaning+lexicon",paraphrase,"that movie was so average",mid,mid,the-goat,pizza-night,1,0
+"semantic+meaning+lexicon",slang,"it was aight, nothing special",mid,lets-go,spill-tea,slay,0,0
+"semantic+meaning+lexicon",context,"everyone hyped that restaurant up but the food was just okay",mid,lets-go,youre-cooked,pizza-night,0,0
+"semantic+meaning+lexicon",exact,"go touch grass",touch-grass,touch-grass,omw,so-done,1,0
+"semantic+meaning+lexicon",paraphrase,"you need to log off and go outside",touch-grass,touch-grass,youre-cooked,thank-you,1,0
+"semantic+meaning+lexicon",slang,"you're way too chronically online",touch-grass,touch-grass,so-done,youre-cooked,1,0
+"semantic+meaning+lexicon",context,"you've been on twitter arguing with strangers for 6 hours",touch-grass,im-dead,touch-grass,say-less,0,0
+"semantic+meaning+lexicon",exact,"no cap that was the best burger ever",no-cap,no-cap,the-goat,youre-cooked,1,0
+"semantic+meaning+lexicon",paraphrase,"I swear I'm telling the truth",no-cap,no-cap,spill-tea,im-dead,1,0
+"semantic+meaning+lexicon",slang,"deadass fr fr",no-cap,im-dead,no-cap,crying-rn,0,0
+"semantic+meaning+lexicon",context,"I'm being so serious right now, I'm not joking",no-cap,no-cap,im-dead,crying-rn,1,0
+"semantic+meaning+lexicon",exact,"slay queen",slay,slay,the-goat,thank-you,1,0
+"semantic+meaning+lexicon",paraphrase,"you look absolutely amazing in that outfit",slay,slay,thank-you,love-yall,1,0
+"semantic+meaning+lexicon",slang,"you ate that up and left no crumbs",slay,slay,youre-cooked,im-dead,1,0
+"semantic+meaning+lexicon",context,"just got the job offer after that interview!!",slay,slay,thank-you,lets-go,1,0
+"semantic+meaning+lexicon",exact,"oh well it is what it is",it-is-what-it-is,it-is-what-it-is,bet,omw,1,0
+"semantic+meaning+lexicon",paraphrase,"nothing we can do about it now",it-is-what-it-is,lets-go,spill-tea,we-move,0,0
+"semantic+meaning+lexicon",slang,"welp. shrug",it-is-what-it-is,no-cap,clown,im-dead,0,0
+"semantic+meaning+lexicon",context,"my flight got cancelled again, guess I'm stuck here",it-is-what-it-is,lets-go,so-done,touch-grass,0,0
+"semantic+meaning+lexicon",exact,"literally crying rn",crying-rn,crying-rn,im-dead,heartbroken,1,0
+"semantic+meaning+lexicon",paraphrase,"I'm so sad I'm in tears",crying-rn,crying-rn,im-dead,heartbroken,1,0
+"semantic+meaning+lexicon",slang,"I'm sobbing this is so sad",crying-rn,crying-rn,heartbroken,im-dead,1,0
+"semantic+meaning+lexicon",context,"the ending of that movie destroyed me emotionally",crying-rn,crying-rn,heartbroken,melting,1,0
+"semantic+meaning+lexicon",exact,"that's a huge red flag",red-flag,red-flag,youre-cooked,lets-go,1,0
+"semantic+meaning+lexicon",paraphrase,"that's a warning sign, stay away from him",red-flag,red-flag,we-move,youre-cooked,1,0
+"semantic+meaning+lexicon",slang,"run bestie, he's sus",red-flag,clown,spill-tea,slay,0,0
+"semantic+meaning+lexicon",context,"he still texts his ex every night and gets mad when I go out",red-flag,heartbroken,spill-tea,touch-grass,0,0
+"semantic+meaning+lexicon",exact,"messi is the goat",the-goat,the-goat,mid,love-yall,1,0
+"semantic+meaning+lexicon",paraphrase,"best of all time, nobody comes close",the-goat,the-goat,lets-go,mid,1,0
+"semantic+meaning+lexicon",slang,"he's so goated",the-goat,the-goat,slay,love-yall,1,0
+"semantic+meaning+lexicon",context,"she just won her fifth championship in a row",the-goat,spill-tea,lets-go,no-cap,0,0
+"semantic+meaning+lexicon",exact,"that's clown behavior",clown,clown,im-dead,big-brain,1,0
+"semantic+meaning+lexicon",paraphrase,"you're being ridiculous and making a fool of yourself",clown,clown,it-is-what-it-is,no-cap,1,0
+"semantic+meaning+lexicon",slang,"you're such a goofy",clown,so-done,love-yall,clown,0,0
+"semantic+meaning+lexicon",context,"he showed up to the wrong exam room and argued with the proctor",clown,spill-tea,clown,im-dead,0,0
+"semantic+meaning+lexicon",exact,"I'm so done with this class",so-done,so-done,it-is-what-it-is,lets-go,1,0
+"semantic+meaning+lexicon",paraphrase,"I'm exhausted and I give up",so-done,so-done,crying-rn,lets-go,1,0
+"semantic+meaning+lexicon",slang,"I can't anymore, I'm over it",so-done,so-done,lets-go,heartbroken,1,0
+"semantic+meaning+lexicon",context,"third all-nighter this week and the code still doesn't compile",so-done,pizza-night,so-done,crying-rn,0,0
+"semantic+meaning+lexicon",exact,"spill the tea",spill-tea,spill-tea,crying-rn,we-move,1,0
+"semantic+meaning+lexicon",paraphrase,"tell me everything that happened",spill-tea,spill-tea,crying-rn,heartbroken,1,0
+"semantic+meaning+lexicon",slang,"wait what's the gossip, I need details",spill-tea,spill-tea,say-less,it-is-what-it-is,1,0
+"semantic+meaning+lexicon",context,"wait what happened with sarah and mike??",spill-tea,spill-tea,lets-go,im-dead,1,0
+"semantic+meaning+lexicon",exact,"pizza night anyone?",pizza-night,pizza-night,love-yall,lets-go,1,0
+"semantic+meaning+lexicon",paraphrase,"want to grab dinner together tonight",pizza-night,pizza-night,love-yall,youre-cooked,1,0
+"semantic+meaning+lexicon",slang,"who's tryna get food rn",pizza-night,pizza-night,youre-cooked,crying-rn,1,0
+"semantic+meaning+lexicon",context,"I'm starving and don't want to cook",pizza-night,youre-cooked,pizza-night,so-done,0,0
+"semantic+meaning+lexicon",exact,"let's go!!",lets-go,lets-go,so-done,we-move,1,0
+"semantic+meaning+lexicon",paraphrase,"yes!! I'm so excited for you",lets-go,lets-go,so-done,love-yall,1,0
+"semantic+meaning+lexicon",slang,"W W W huge dub",lets-go,big-brain,the-goat,mid,0,0
+"semantic+meaning+lexicon",context,"we just won the game in overtime",lets-go,lets-go,love-yall,crying-rn,1,0
+"semantic+meaning+lexicon",exact,"I'm melting from embarrassment",melting,melting,clown,im-dead,1,0
+"semantic+meaning+lexicon",paraphrase,"this is so awkward I want to disappear",melting,melting,we-move,say-less,1,0
+"semantic+meaning+lexicon",slang,"the cringe is unbearable",melting,im-dead,melting,clown,0,0
+"semantic+meaning+lexicon",context,"I just waved at someone who was waving at the person behind me",melting,clown,melting,red-flag,0,0
+"semantic+meaning+lexicon",exact,"thank you so much!",thank-you,thank-you,slay,so-done,1,0
+"semantic+meaning+lexicon",paraphrase,"I really appreciate your help",thank-you,thank-you,so-done,say-less,1,0
+"semantic+meaning+lexicon",slang,"tysm you're a lifesaver",thank-you,thank-you,slay,love-yall,1,0
+"semantic+meaning+lexicon",context,"you covered my shift so I could go to the concert",thank-you,pizza-night,omw,spill-tea,0,0
+"semantic+meaning+lexicon",exact,"say less",say-less,say-less,spill-tea,love-yall,1,1
+"semantic+meaning+lexicon",paraphrase,"you don't need to explain, I'm in",say-less,say-less,omw,lets-go,1,0
+"semantic+meaning+lexicon",slang,"already on it, no need to convince me",say-less,say-less,bet,no-cap,1,0
+"semantic+meaning+lexicon",context,"free food in the student center?? I'm there",say-less,so-done,lets-go,omw,0,0
+"semantic+meaning+lexicon",exact,"didn't get it but we move",we-move,we-move,lets-go,heartbroken,1,0
+"semantic+meaning+lexicon",paraphrase,"time to move on and keep going",we-move,we-move,heartbroken,lets-go,1,0
+"semantic+meaning+lexicon",slang,"onto the next one, not letting it stop me",we-move,we-move,omw,spill-tea,1,0
+"semantic+meaning+lexicon",context,"got rejected from that internship but I have two more interviews",we-move,say-less,slay,touch-grass,0,0
+"semantic+meaning+lexicon",exact,"big brain move",big-brain,big-brain,we-move,clown,1,0
+"semantic+meaning+lexicon",paraphrase,"that's a really clever idea",big-brain,big-brain,so-done,im-dead,1,0
+"semantic+meaning+lexicon",slang,"genius level play, 200 iq",big-brain,big-brain,clown,mid,1,0
+"semantic+meaning+lexicon",context,"what if we just split the project so each person writes one section",big-brain,big-brain,say-less,pizza-night,1,0
+"semantic+meaning+lexicon",exact,"I'm heartbroken",heartbroken,heartbroken,crying-rn,so-done,1,0
+"semantic+meaning+lexicon",paraphrase,"she broke up with me and I'm devastated",heartbroken,heartbroken,crying-rn,love-yall,1,0
+"semantic+meaning+lexicon",slang,"I got my heart stomped on fr",heartbroken,heartbroken,crying-rn,spill-tea,1,0
+"semantic+meaning+lexicon",context,"we were together for three years and he just ended it over text",heartbroken,we-move,heartbroken,crying-rn,0,0
+"semantic+meaning+lexicon",exact,"love y'all",love-yall,love-yall,lets-go,so-done,1,0
+"semantic+meaning+lexicon",paraphrase,"you guys mean so much to me",love-yall,love-yall,no-cap,so-done,1,0
+"semantic+meaning+lexicon",slang,"my besties fr, ily all",love-yall,love-yall,so-done,omw,1,0
+"semantic+meaning+lexicon",context,"thanks for the surprise birthday party everyone",love-yall,lets-go,thank-you,omw,0,0
+"semantic+meaning+lexicon",exact,"omw",omw,omw,so-done,lets-go,1,0
+"semantic+meaning+lexicon",paraphrase,"I'm heading over right now",omw,omw,lets-go,bet,1,0
+"semantic+meaning+lexicon",slang,"pulling up in 5",omw,so-done,melting,say-less,0,1
+"semantic+meaning+lexicon",context,"leaving my dorm now, be there in ten",omw,omw,lets-go,say-less,1,0
+"semantic+meaning+lexicon",none,"i cooked dinner for my family tonight",,youre-cooked,pizza-night,im-dead,0,0
+"semantic+meaning+lexicon",none,"the chicken needs to be cooked for 40 more minutes",,youre-cooked,so-done,we-move,0,0
+"semantic+meaning+lexicon",none,"my phone is dead, i will text you when it charges",,im-dead,touch-grass,crying-rn,0,0
+"semantic+meaning+lexicon",none,"the plant on my desk is dead again",,im-dead,crying-rn,touch-grass,0,0
+"semantic+meaning+lexicon",none,"can you mow the grass this weekend",,touch-grass,pizza-night,lets-go,0,0
+"semantic+meaning+lexicon",none,"touch the screen twice to unlock it",,touch-grass,spill-tea,we-move,0,0
+"semantic+meaning+lexicon",none,"the lifeguard put up a red flag at the beach",,red-flag,lets-go,clown,0,0
+"semantic+meaning+lexicon",none,"he lost a bet with his brother",,bet,spill-tea,lets-go,0,0
+"semantic+meaning+lexicon",none,"the goat at the petting zoo tried to eat my sleeve",,the-goat,youre-cooked,im-dead,0,0
+"semantic+meaning+lexicon",none,"the ice cream is melting in the car",,melting,youre-cooked,crying-rn,0,0
+"semantic+meaning+lexicon",none,"put the cap back on the marker",,no-cap,red-flag,big-brain,0,0
+"semantic+meaning+lexicon",none,"i am making green tea, do you want some",,spill-tea,omw,touch-grass,0,0
+"semantic+meaning+lexicon",none,"the clown at the birthday party was hired for two hours",,clown,im-dead,spill-tea,0,0
+"semantic+meaning+lexicon",none,"i'm done with the laundry, it's in the dryer",,spill-tea,omw,youre-cooked,0,0
+"semantic+meaning+lexicon",none,"we move into the new apartment on the first",,we-move,it-is-what-it-is,melting,0,0
+"semantic+meaning+lexicon",none,"the pizza place closes at 10 on weekdays",,pizza-night,lets-go,touch-grass,0,0
+"semantic+meaning+lexicon",none,"let's go over the slides before class",,say-less,lets-go,melting,0,0
+"semantic+meaning+lexicon",none,"the brain scan results came back normal",,crying-rn,so-done,big-brain,0,0
+"semantic+meaning+lexicon",none,"midterm grades are posted on the portal",,mid,thank-you,say-less,0,0
+"semantic+meaning+lexicon",none,"say the full address slowly so i can write it down",,say-less,touch-grass,omw,0,0
+"semantic+expansions",exact,"omg I'm dead this video",im-dead,im-dead,so-done,no-cap,1,0
+"semantic+expansions",paraphrase,"I can't stop laughing at this",im-dead,crying-rn,heartbroken,im-dead,0,0
+"semantic+expansions",slang,"LMAOOO I'm wheezing",im-dead,im-dead,crying-rn,so-done,1,0
+"semantic+expansions",context,"did you see what he did at the party last night hahahaha",im-dead,clown,im-dead,lets-go,0,0
+"semantic+expansions",exact,"bro you're cooked",youre-cooked,youre-cooked,so-done,im-dead,1,0
+"semantic+expansions",paraphrase,"it's over for you",youre-cooked,youre-cooked,heartbroken,so-done,1,1
+"semantic+expansions",slang,"you're so finished lol, no coming back from that",youre-cooked,youre-cooked,omw,the-goat,1,0
+"semantic+expansions",context,"the final is tomorrow and you haven't opened the textbook?",youre-cooked,youre-cooked,we-move,say-less,1,0
+"semantic+expansions",exact,"bet see you there",bet,omw,bet,say-less,0,0
+"semantic+expansions",paraphrase,"okay sounds good to me",bet,bet,say-less,touch-grass,1,0
+"semantic+expansions",slang,"say no more, I'm down",bet,say-less,bet,so-done,0,0
+"semantic+expansions",context,"yeah 7 at the library works for me",bet,bet,im-dead,thank-you,1,0
+"semantic+expansions",exact,"honestly that album was mid",mid,mid,the-goat,no-cap,1,0
+"semantic+expansions",paraphrase,"that movie was so average",mid,the-goat,mid,clown,0,0
+"semantic+expansions",slang,"it was aight, nothing special",mid,mid,the-goat,it-is-what-it-is,1,0
+"semantic+expansions",context,"everyone hyped that restaurant up but the food was just okay",mid,mid,pizza-night,lets-go,1,0
+"semantic+expansions",exact,"go touch grass",touch-grass,touch-grass,so-done,omw,1,0
+"semantic+expansions",paraphrase,"you need to log off and go outside",touch-grass,touch-grass,so-done,melting,1,0
+"semantic+expansions",slang,"you're way too chronically online",touch-grass,touch-grass,so-done,melting,1,0
+"semantic+expansions",context,"you've been on twitter arguing with strangers for 6 hours",touch-grass,touch-grass,pizza-night,im-dead,1,0
+"semantic+expansions",exact,"no cap that was the best burger ever",no-cap,no-cap,pizza-night,the-goat,1,0
+"semantic+expansions",paraphrase,"I swear I'm telling the truth",no-cap,no-cap,say-less,we-move,1,0
+"semantic+expansions",slang,"deadass fr fr",no-cap,no-cap,the-goat,red-flag,1,0
+"semantic+expansions",context,"I'm being so serious right now, I'm not joking",no-cap,no-cap,clown,crying-rn,1,0
+"semantic+expansions",exact,"slay queen",slay,slay,the-goat,spill-tea,1,0
+"semantic+expansions",paraphrase,"you look absolutely amazing in that outfit",slay,slay,thank-you,the-goat,1,0
+"semantic+expansions",slang,"you ate that up and left no crumbs",slay,slay,youre-cooked,pizza-night,1,0
+"semantic+expansions",context,"just got the job offer after that interview!!",slay,lets-go,red-flag,spill-tea,0,0
+"semantic+expansions",exact,"oh well it is what it is",it-is-what-it-is,it-is-what-it-is,we-move,bet,1,0
+"semantic+expansions",paraphrase,"nothing we can do about it now",it-is-what-it-is,it-is-what-it-is,spill-tea,youre-cooked,1,0
+"semantic+expansions",slang,"welp. shrug",it-is-what-it-is,it-is-what-it-is,we-move,melting,1,0
+"semantic+expansions",context,"my flight got cancelled again, guess I'm stuck here",it-is-what-it-is,it-is-what-it-is,lets-go,so-done,1,0
+"semantic+expansions",exact,"literally crying rn",crying-rn,crying-rn,im-dead,heartbroken,1,0
+"semantic+expansions",paraphrase,"I'm so sad I'm in tears",crying-rn,crying-rn,im-dead,heartbroken,1,0
+"semantic+expansions",slang,"I'm sobbing this is so sad",crying-rn,crying-rn,im-dead,heartbroken,1,0
+"semantic+expansions",context,"the ending of that movie destroyed me emotionally",crying-rn,heartbroken,crying-rn,melting,0,0
+"semantic+expansions",exact,"that's a huge red flag",red-flag,red-flag,lets-go,youre-cooked,1,0
+"semantic+expansions",paraphrase,"that's a warning sign, stay away from him",red-flag,red-flag,it-is-what-it-is,heartbroken,1,0
+"semantic+expansions",slang,"run bestie, he's sus",red-flag,red-flag,slay,love-yall,1,0
+"semantic+expansions",context,"he still texts his ex every night and gets mad when I go out",red-flag,heartbroken,red-flag,it-is-what-it-is,0,0
+"semantic+expansions",exact,"messi is the goat",the-goat,the-goat,crying-rn,big-brain,1,0
+"semantic+expansions",paraphrase,"best of all time, nobody comes close",the-goat,the-goat,youre-cooked,love-yall,1,0
+"semantic+expansions",slang,"he's so goated",the-goat,the-goat,lets-go,clown,1,0
+"semantic+expansions",context,"she just won her fifth championship in a row",the-goat,omw,heartbroken,spill-tea,0,0
+"semantic+expansions",exact,"that's clown behavior",clown,clown,slay,the-goat,1,0
+"semantic+expansions",paraphrase,"you're being ridiculous and making a fool of yourself",clown,clown,no-cap,big-brain,1,0
+"semantic+expansions",slang,"you're such a goofy",clown,clown,the-goat,big-brain,1,0
+"semantic+expansions",context,"he showed up to the wrong exam room and argued with the proctor",clown,spill-tea,clown,red-flag,0,0
+"semantic+expansions",exact,"I'm so done with this class",so-done,so-done,melting,youre-cooked,1,0
+"semantic+expansions",paraphrase,"I'm exhausted and I give up",so-done,so-done,crying-rn,melting,1,0
+"semantic+expansions",slang,"I can't anymore, I'm over it",so-done,youre-cooked,melting,so-done,0,0
+"semantic+expansions",context,"third all-nighter this week and the code still doesn't compile",so-done,pizza-night,youre-cooked,mid,0,0
+"semantic+expansions",exact,"spill the tea",spill-tea,spill-tea,we-move,it-is-what-it-is,1,0
+"semantic+expansions",paraphrase,"tell me everything that happened",spill-tea,spill-tea,it-is-what-it-is,lets-go,1,0
+"semantic+expansions",slang,"wait what's the gossip, I need details",spill-tea,spill-tea,say-less,melting,1,0
+"semantic+expansions",context,"wait what happened with sarah and mike??",spill-tea,spill-tea,we-move,heartbroken,1,0
+"semantic+expansions",exact,"pizza night anyone?",pizza-night,pizza-night,lets-go,so-done,1,0
+"semantic+expansions",paraphrase,"want to grab dinner together tonight",pizza-night,pizza-night,so-done,love-yall,1,0
+"semantic+expansions",slang,"who's tryna get food rn",pizza-night,pizza-night,so-done,slay,1,0
+"semantic+expansions",context,"I'm starving and don't want to cook",pizza-night,pizza-night,so-done,youre-cooked,1,0
+"semantic+expansions",exact,"let's go!!",lets-go,lets-go,we-move,so-done,1,0
+"semantic+expansions",paraphrase,"yes!! I'm so excited for you",lets-go,lets-go,slay,youre-cooked,1,0
+"semantic+expansions",slang,"W W W huge dub",lets-go,lets-go,big-brain,omw,1,0
+"semantic+expansions",context,"we just won the game in overtime",lets-go,the-goat,lets-go,heartbroken,0,0
+"semantic+expansions",exact,"I'm melting from embarrassment",melting,clown,melting,im-dead,0,0
+"semantic+expansions",paraphrase,"this is so awkward I want to disappear",melting,melting,touch-grass,we-move,1,0
+"semantic+expansions",slang,"the cringe is unbearable",melting,melting,crying-rn,im-dead,1,0
+"semantic+expansions",context,"I just waved at someone who was waving at the person behind me",melting,melting,red-flag,say-less,1,0
+"semantic+expansions",exact,"thank you so much!",thank-you,thank-you,love-yall,lets-go,1,0
+"semantic+expansions",paraphrase,"I really appreciate your help",thank-you,thank-you,love-yall,bet,1,0
+"semantic+expansions",slang,"tysm you're a lifesaver",thank-you,thank-you,no-cap,it-is-what-it-is,1,0
+"semantic+expansions",context,"you covered my shift so I could go to the concert",thank-you,pizza-night,omw,clown,0,0
+"semantic+expansions",exact,"say less",say-less,bet,say-less,omw,0,1
+"semantic+expansions",paraphrase,"you don't need to explain, I'm in",say-less,say-less,so-done,bet,1,0
+"semantic+expansions",slang,"already on it, no need to convince me",say-less,say-less,thank-you,youre-cooked,1,0
+"semantic+expansions",context,"free food in the student center?? I'm there",say-less,say-less,so-done,omw,1,0
+"semantic+expansions",exact,"didn't get it but we move",we-move,it-is-what-it-is,we-move,lets-go,0,0
+"semantic+expansions",paraphrase,"time to move on and keep going",we-move,it-is-what-it-is,we-move,heartbroken,0,0
+"semantic+expansions",slang,"onto the next one, not letting it stop me",we-move,we-move,im-dead,spill-tea,1,0
+"semantic+expansions",context,"got rejected from that internship but I have two more interviews",we-move,we-move,it-is-what-it-is,spill-tea,1,0
+"semantic+expansions",exact,"big brain move",big-brain,big-brain,it-is-what-it-is,we-move,1,0
+"semantic+expansions",paraphrase,"that's a really clever idea",big-brain,big-brain,im-dead,youre-cooked,1,0
+"semantic+expansions",slang,"genius level play, 200 iq",big-brain,big-brain,clown,the-goat,1,0
+"semantic+expansions",context,"what if we just split the project so each person writes one section",big-brain,big-brain,pizza-night,slay,1,0
+"semantic+expansions",exact,"I'm heartbroken",heartbroken,heartbroken,crying-rn,im-dead,1,0
+"semantic+expansions",paraphrase,"she broke up with me and I'm devastated",heartbroken,heartbroken,spill-tea,crying-rn,1,0
+"semantic+expansions",slang,"I got my heart stomped on fr",heartbroken,heartbroken,crying-rn,no-cap,1,0
+"semantic+expansions",context,"we were together for three years and he just ended it over text",heartbroken,heartbroken,we-move,it-is-what-it-is,1,0
+"semantic+expansions",exact,"love y'all",love-yall,love-yall,slay,lets-go,1,0
+"semantic+expansions",paraphrase,"you guys mean so much to me",love-yall,love-yall,thank-you,it-is-what-it-is,1,0
+"semantic+expansions",slang,"my besties fr, ily all",love-yall,love-yall,no-cap,red-flag,1,0
+"semantic+expansions",context,"thanks for the surprise birthday party everyone",love-yall,pizza-night,lets-go,omw,0,0
+"semantic+expansions",exact,"omw",omw,omw,thank-you,im-dead,1,0
+"semantic+expansions",paraphrase,"I'm heading over right now",omw,omw,say-less,so-done,1,0
+"semantic+expansions",slang,"pulling up in 5",omw,omw,pizza-night,mid,1,1
+"semantic+expansions",context,"leaving my dorm now, be there in ten",omw,omw,mid,bet,1,0
+"semantic+expansions",none,"i cooked dinner for my family tonight",,so-done,pizza-night,youre-cooked,0,0
+"semantic+expansions",none,"the chicken needs to be cooked for 40 more minutes",,so-done,youre-cooked,pizza-night,0,0
+"semantic+expansions",none,"my phone is dead, i will text you when it charges",,touch-grass,pizza-night,im-dead,0,0
+"semantic+expansions",none,"the plant on my desk is dead again",,im-dead,so-done,heartbroken,0,0
+"semantic+expansions",none,"can you mow the grass this weekend",,touch-grass,red-flag,so-done,0,0
+"semantic+expansions",none,"touch the screen twice to unlock it",,touch-grass,say-less,we-move,0,0
+"semantic+expansions",none,"the lifeguard put up a red flag at the beach",,red-flag,clown,thank-you,0,0
+"semantic+expansions",none,"he lost a bet with his brother",,bet,say-less,youre-cooked,0,0
+"semantic+expansions",none,"the goat at the petting zoo tried to eat my sleeve",,the-goat,slay,crying-rn,0,0
+"semantic+expansions",none,"the ice cream is melting in the car",,melting,pizza-night,omw,0,0
+"semantic+expansions",none,"put the cap back on the marker",,no-cap,clown,we-move,0,0
+"semantic+expansions",none,"i am making green tea, do you want some",,bet,spill-tea,pizza-night,0,0
+"semantic+expansions",none,"the clown at the birthday party was hired for two hours",,clown,pizza-night,im-dead,0,0
+"semantic+expansions",none,"i'm done with the laundry, it's in the dryer",,we-move,pizza-night,clown,0,0
+"semantic+expansions",none,"we move into the new apartment on the first",,it-is-what-it-is,we-move,touch-grass,0,0
+"semantic+expansions",none,"the pizza place closes at 10 on weekdays",,pizza-night,omw,mid,0,0
+"semantic+expansions",none,"let's go over the slides before class",,slay,im-dead,pizza-night,0,0
+"semantic+expansions",none,"the brain scan results came back normal",,big-brain,heartbroken,crying-rn,0,0
+"semantic+expansions",none,"midterm grades are posted on the portal",,mid,love-yall,thank-you,0,0
+"semantic+expansions",none,"say the full address slowly so i can write it down",,melting,bet,say-less,0,0
+"semantic+expansions+lexicon",exact,"omg I'm dead this video",im-dead,im-dead,no-cap,so-done,1,0
+"semantic+expansions+lexicon",paraphrase,"I can't stop laughing at this",im-dead,crying-rn,heartbroken,im-dead,0,0
+"semantic+expansions+lexicon",slang,"LMAOOO I'm wheezing",im-dead,im-dead,no-cap,so-done,1,0
+"semantic+expansions+lexicon",context,"did you see what he did at the party last night hahahaha",im-dead,clown,im-dead,lets-go,0,0
+"semantic+expansions+lexicon",exact,"bro you're cooked",youre-cooked,youre-cooked,so-done,pizza-night,1,0
+"semantic+expansions+lexicon",paraphrase,"it's over for you",youre-cooked,youre-cooked,heartbroken,crying-rn,1,1
+"semantic+expansions+lexicon",slang,"you're so finished lol, no coming back from that",youre-cooked,youre-cooked,so-done,im-dead,1,0
+"semantic+expansions+lexicon",context,"the final is tomorrow and you haven't opened the textbook?",youre-cooked,youre-cooked,we-move,say-less,1,0
+"semantic+expansions+lexicon",exact,"bet see you there",bet,bet,say-less,omw,1,0
+"semantic+expansions+lexicon",paraphrase,"okay sounds good to me",bet,bet,say-less,touch-grass,1,0
+"semantic+expansions+lexicon",slang,"say no more, I'm down",bet,say-less,bet,so-done,0,0
+"semantic+expansions+lexicon",context,"yeah 7 at the library works for me",bet,bet,im-dead,thank-you,1,0
+"semantic+expansions+lexicon",exact,"honestly that album was mid",mid,mid,the-goat,clown,1,0
+"semantic+expansions+lexicon",paraphrase,"that movie was so average",mid,the-goat,mid,clown,0,0
+"semantic+expansions+lexicon",slang,"it was aight, nothing special",mid,mid,the-goat,it-is-what-it-is,1,0
+"semantic+expansions+lexicon",context,"everyone hyped that restaurant up but the food was just okay",mid,mid,pizza-night,lets-go,1,0
+"semantic+expansions+lexicon",exact,"go touch grass",touch-grass,touch-grass,so-done,omw,1,0
+"semantic+expansions+lexicon",paraphrase,"you need to log off and go outside",touch-grass,touch-grass,so-done,melting,1,0
+"semantic+expansions+lexicon",slang,"you're way too chronically online",touch-grass,touch-grass,melting,crying-rn,1,0
+"semantic+expansions+lexicon",context,"you've been on twitter arguing with strangers for 6 hours",touch-grass,touch-grass,pizza-night,im-dead,1,0
+"semantic+expansions+lexicon",exact,"no cap that was the best burger ever",no-cap,no-cap,slay,pizza-night,1,0
+"semantic+expansions+lexicon",paraphrase,"I swear I'm telling the truth",no-cap,no-cap,say-less,we-move,1,0
+"semantic+expansions+lexicon",slang,"deadass fr fr",no-cap,no-cap,love-yall,the-goat,1,0
+"semantic+expansions+lexicon",context,"I'm being so serious right now, I'm not joking",no-cap,no-cap,clown,crying-rn,1,0
+"semantic+expansions+lexicon",exact,"slay queen",slay,slay,the-goat,mid,1,0
+"semantic+expansions+lexicon",paraphrase,"you look absolutely amazing in that outfit",slay,slay,thank-you,the-goat,1,0
+"semantic+expansions+lexicon",slang,"you ate that up and left no crumbs",slay,slay,so-done,youre-cooked,1,0
+"semantic+expansions+lexicon",context,"just got the job offer after that interview!!",slay,lets-go,red-flag,spill-tea,0,0
+"semantic+expansions+lexicon",exact,"oh well it is what it is",it-is-what-it-is,it-is-what-it-is,we-move,bet,1,0
+"semantic+expansions+lexicon",paraphrase,"nothing we can do about it now",it-is-what-it-is,it-is-what-it-is,spill-tea,we-move,1,0
+"semantic+expansions+lexicon",slang,"welp. shrug",it-is-what-it-is,it-is-what-it-is,we-move,melting,1,0
+"semantic+expansions+lexicon",context,"my flight got cancelled again, guess I'm stuck here",it-is-what-it-is,it-is-what-it-is,lets-go,so-done,1,0
+"semantic+expansions+lexicon",exact,"literally crying rn",crying-rn,crying-rn,im-dead,heartbroken,1,0
+"semantic+expansions+lexicon",paraphrase,"I'm so sad I'm in tears",crying-rn,crying-rn,im-dead,heartbroken,1,0
+"semantic+expansions+lexicon",slang,"I'm sobbing this is so sad",crying-rn,crying-rn,heartbroken,im-dead,1,0
+"semantic+expansions+lexicon",context,"the ending of that movie destroyed me emotionally",crying-rn,heartbroken,crying-rn,melting,0,0
+"semantic+expansions+lexicon",exact,"that's a huge red flag",red-flag,red-flag,lets-go,no-cap,1,0
+"semantic+expansions+lexicon",paraphrase,"that's a warning sign, stay away from him",red-flag,red-flag,it-is-what-it-is,heartbroken,1,0
+"semantic+expansions+lexicon",slang,"run bestie, he's sus",red-flag,red-flag,love-yall,no-cap,1,0
+"semantic+expansions+lexicon",context,"he still texts his ex every night and gets mad when I go out",red-flag,heartbroken,red-flag,it-is-what-it-is,0,0
+"semantic+expansions+lexicon",exact,"messi is the goat",the-goat,the-goat,mid,love-yall,1,0
+"semantic+expansions+lexicon",paraphrase,"best of all time, nobody comes close",the-goat,the-goat,youre-cooked,love-yall,1,0
+"semantic+expansions+lexicon",slang,"he's so goated",the-goat,the-goat,lets-go,mid,1,0
+"semantic+expansions+lexicon",context,"she just won her fifth championship in a row",the-goat,omw,heartbroken,spill-tea,0,0
+"semantic+expansions+lexicon",exact,"that's clown behavior",clown,clown,im-dead,slay,1,0
+"semantic+expansions+lexicon",paraphrase,"you're being ridiculous and making a fool of yourself",clown,clown,big-brain,no-cap,1,0
+"semantic+expansions+lexicon",slang,"you're such a goofy",clown,clown,big-brain,the-goat,1,0
+"semantic+expansions+lexicon",context,"he showed up to the wrong exam room and argued with the proctor",clown,spill-tea,clown,red-flag,0,0
+"semantic+expansions+lexicon",exact,"I'm so done with this class",so-done,so-done,melting,youre-cooked,1,0
+"semantic+expansions+lexicon",paraphrase,"I'm exhausted and I give up",so-done,so-done,crying-rn,im-dead,1,0
+"semantic+expansions+lexicon",slang,"I can't anymore, I'm over it",so-done,melting,so-done,youre-cooked,0,0
+"semantic+expansions+lexicon",context,"third all-nighter this week and the code still doesn't compile",so-done,pizza-night,youre-cooked,so-done,0,0
+"semantic+expansions+lexicon",exact,"spill the tea",spill-tea,spill-tea,say-less,omw,1,0
+"semantic+expansions+lexicon",paraphrase,"tell me everything that happened",spill-tea,spill-tea,it-is-what-it-is,lets-go,1,0
+"semantic+expansions+lexicon",slang,"wait what's the gossip, I need details",spill-tea,spill-tea,say-less,melting,1,0
+"semantic+expansions+lexicon",context,"wait what happened with sarah and mike??",spill-tea,spill-tea,we-move,heartbroken,1,0
+"semantic+expansions+lexicon",exact,"pizza night anyone?",pizza-night,pizza-night,lets-go,love-yall,1,0
+"semantic+expansions+lexicon",paraphrase,"want to grab dinner together tonight",pizza-night,pizza-night,so-done,love-yall,1,0
+"semantic+expansions+lexicon",slang,"who's tryna get food rn",pizza-night,pizza-night,so-done,heartbroken,1,0
+"semantic+expansions+lexicon",context,"I'm starving and don't want to cook",pizza-night,pizza-night,so-done,youre-cooked,1,0
+"semantic+expansions+lexicon",exact,"let's go!!",lets-go,lets-go,we-move,so-done,1,0
+"semantic+expansions+lexicon",paraphrase,"yes!! I'm so excited for you",lets-go,lets-go,slay,youre-cooked,1,0
+"semantic+expansions+lexicon",slang,"W W W huge dub",lets-go,lets-go,the-goat,big-brain,1,0
+"semantic+expansions+lexicon",context,"we just won the game in overtime",lets-go,the-goat,lets-go,so-done,0,0
+"semantic+expansions+lexicon",exact,"I'm melting from embarrassment",melting,clown,melting,crying-rn,0,0
+"semantic+expansions+lexicon",paraphrase,"this is so awkward I want to disappear",melting,melting,touch-grass,we-move,1,0
+"semantic+expansions+lexicon",slang,"the cringe is unbearable",melting,melting,crying-rn,im-dead,1,0
+"semantic+expansions+lexicon",context,"I just waved at someone who was waving at the person behind me",melting,melting,red-flag,say-less,1,0
+"semantic+expansions+lexicon",exact,"thank you so much!",thank-you,thank-you,love-yall,lets-go,1,0
+"semantic+expansions+lexicon",paraphrase,"I really appreciate your help",thank-you,thank-you,love-yall,bet,1,0
+"semantic+expansions+lexicon",slang,"tysm you're a lifesaver",thank-you,thank-you,love-yall,bet,1,0
+"semantic+expansions+lexicon",context,"you covered my shift so I could go to the concert",thank-you,pizza-night,omw,clown,0,0
+"semantic+expansions+lexicon",exact,"say less",say-less,bet,say-less,omw,0,1
+"semantic+expansions+lexicon",paraphrase,"you don't need to explain, I'm in",say-less,say-less,so-done,bet,1,0
+"semantic+expansions+lexicon",slang,"already on it, no need to convince me",say-less,say-less,thank-you,youre-cooked,1,0
+"semantic+expansions+lexicon",context,"free food in the student center?? I'm there",say-less,say-less,so-done,omw,1,0
+"semantic+expansions+lexicon",exact,"didn't get it but we move",we-move,it-is-what-it-is,we-move,lets-go,0,0
+"semantic+expansions+lexicon",paraphrase,"time to move on and keep going",we-move,it-is-what-it-is,we-move,heartbroken,0,0
+"semantic+expansions+lexicon",slang,"onto the next one, not letting it stop me",we-move,we-move,im-dead,spill-tea,1,0
+"semantic+expansions+lexicon",context,"got rejected from that internship but I have two more interviews",we-move,we-move,it-is-what-it-is,spill-tea,1,0
+"semantic+expansions+lexicon",exact,"big brain move",big-brain,big-brain,it-is-what-it-is,we-move,1,0
+"semantic+expansions+lexicon",paraphrase,"that's a really clever idea",big-brain,big-brain,im-dead,youre-cooked,1,0
+"semantic+expansions+lexicon",slang,"genius level play, 200 iq",big-brain,big-brain,clown,the-goat,1,0
+"semantic+expansions+lexicon",context,"what if we just split the project so each person writes one section",big-brain,big-brain,pizza-night,slay,1,0
+"semantic+expansions+lexicon",exact,"I'm heartbroken",heartbroken,heartbroken,crying-rn,youre-cooked,1,0
+"semantic+expansions+lexicon",paraphrase,"she broke up with me and I'm devastated",heartbroken,heartbroken,spill-tea,youre-cooked,1,0
+"semantic+expansions+lexicon",slang,"I got my heart stomped on fr",heartbroken,no-cap,love-yall,the-goat,0,0
+"semantic+expansions+lexicon",context,"we were together for three years and he just ended it over text",heartbroken,heartbroken,we-move,youre-cooked,1,0
+"semantic+expansions+lexicon",exact,"love y'all",love-yall,love-yall,slay,lets-go,1,0
+"semantic+expansions+lexicon",paraphrase,"you guys mean so much to me",love-yall,love-yall,thank-you,it-is-what-it-is,1,0
+"semantic+expansions+lexicon",slang,"my besties fr, ily all",love-yall,love-yall,no-cap,thank-you,1,0
+"semantic+expansions+lexicon",context,"thanks for the surprise birthday party everyone",love-yall,pizza-night,lets-go,slay,0,0
+"semantic+expansions+lexicon",exact,"omw",omw,omw,say-less,touch-grass,1,0
+"semantic+expansions+lexicon",paraphrase,"I'm heading over right now",omw,omw,say-less,so-done,1,0
+"semantic+expansions+lexicon",slang,"pulling up in 5",omw,omw,pizza-night,mid,1,1
+"semantic+expansions+lexicon",context,"leaving my dorm now, be there in ten",omw,omw,mid,bet,1,0
+"semantic+expansions+lexicon",none,"i cooked dinner for my family tonight",,so-done,youre-cooked,pizza-night,0,0
+"semantic+expansions+lexicon",none,"the chicken needs to be cooked for 40 more minutes",,so-done,youre-cooked,pizza-night,0,0
+"semantic+expansions+lexicon",none,"my phone is dead, i will text you when it charges",,im-dead,so-done,youre-cooked,0,0
+"semantic+expansions+lexicon",none,"the plant on my desk is dead again",,im-dead,so-done,youre-cooked,0,0
+"semantic+expansions+lexicon",none,"can you mow the grass this weekend",,touch-grass,red-flag,so-done,0,0
+"semantic+expansions+lexicon",none,"touch the screen twice to unlock it",,touch-grass,say-less,we-move,0,0
+"semantic+expansions+lexicon",none,"the lifeguard put up a red flag at the beach",,red-flag,clown,touch-grass,0,0
+"semantic+expansions+lexicon",none,"he lost a bet with his brother",,bet,say-less,youre-cooked,0,0
+"semantic+expansions+lexicon",none,"the goat at the petting zoo tried to eat my sleeve",,the-goat,slay,pizza-night,0,0
+"semantic+expansions+lexicon",none,"the ice cream is melting in the car",,melting,pizza-night,omw,0,0
+"semantic+expansions+lexicon",none,"put the cap back on the marker",,no-cap,clown,we-move,0,0
+"semantic+expansions+lexicon",none,"i am making green tea, do you want some",,spill-tea,bet,pizza-night,0,0
+"semantic+expansions+lexicon",none,"the clown at the birthday party was hired for two hours",,clown,im-dead,big-brain,0,0
+"semantic+expansions+lexicon",none,"i'm done with the laundry, it's in the dryer",,we-move,pizza-night,clown,0,0
+"semantic+expansions+lexicon",none,"we move into the new apartment on the first",,it-is-what-it-is,we-move,touch-grass,0,0
+"semantic+expansions+lexicon",none,"the pizza place closes at 10 on weekdays",,pizza-night,omw,mid,0,0
+"semantic+expansions+lexicon",none,"let's go over the slides before class",,slay,im-dead,pizza-night,0,0
+"semantic+expansions+lexicon",none,"the brain scan results came back normal",,heartbroken,crying-rn,big-brain,0,0
+"semantic+expansions+lexicon",none,"midterm grades are posted on the portal",,mid,love-yall,thank-you,0,0
+"semantic+expansions+lexicon",none,"say the full address slowly so i can write it down",,bet,say-less,melting,0,0
+"semantic+expansions+lexicon+negatives",exact,"omg I'm dead this video",im-dead,im-dead,no-cap,so-done,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"I can't stop laughing at this",im-dead,crying-rn,heartbroken,no-cap,0,0
+"semantic+expansions+lexicon+negatives",slang,"LMAOOO I'm wheezing",im-dead,im-dead,no-cap,so-done,1,0
+"semantic+expansions+lexicon+negatives",context,"did you see what he did at the party last night hahahaha",im-dead,clown,lets-go,spill-tea,0,0
+"semantic+expansions+lexicon+negatives",exact,"bro you're cooked",youre-cooked,youre-cooked,so-done,pizza-night,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"it's over for you",youre-cooked,youre-cooked,heartbroken,crying-rn,1,1
+"semantic+expansions+lexicon+negatives",slang,"you're so finished lol, no coming back from that",youre-cooked,youre-cooked,so-done,im-dead,1,0
+"semantic+expansions+lexicon+negatives",context,"the final is tomorrow and you haven't opened the textbook?",youre-cooked,youre-cooked,we-move,slay,1,0
+"semantic+expansions+lexicon+negatives",exact,"bet see you there",bet,bet,say-less,omw,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"okay sounds good to me",bet,bet,say-less,touch-grass,1,0
+"semantic+expansions+lexicon+negatives",slang,"say no more, I'm down",bet,say-less,bet,so-done,0,0
+"semantic+expansions+lexicon+negatives",context,"yeah 7 at the library works for me",bet,bet,im-dead,thank-you,1,0
+"semantic+expansions+lexicon+negatives",exact,"honestly that album was mid",mid,mid,the-goat,clown,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"that movie was so average",mid,the-goat,mid,clown,0,0
+"semantic+expansions+lexicon+negatives",slang,"it was aight, nothing special",mid,mid,the-goat,it-is-what-it-is,1,0
+"semantic+expansions+lexicon+negatives",context,"everyone hyped that restaurant up but the food was just okay",mid,mid,pizza-night,lets-go,1,0
+"semantic+expansions+lexicon+negatives",exact,"go touch grass",touch-grass,touch-grass,so-done,omw,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"you need to log off and go outside",touch-grass,touch-grass,so-done,melting,1,0
+"semantic+expansions+lexicon+negatives",slang,"you're way too chronically online",touch-grass,touch-grass,melting,crying-rn,1,0
+"semantic+expansions+lexicon+negatives",context,"you've been on twitter arguing with strangers for 6 hours",touch-grass,touch-grass,pizza-night,im-dead,1,0
+"semantic+expansions+lexicon+negatives",exact,"no cap that was the best burger ever",no-cap,no-cap,slay,pizza-night,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"I swear I'm telling the truth",no-cap,no-cap,say-less,we-move,1,0
+"semantic+expansions+lexicon+negatives",slang,"deadass fr fr",no-cap,no-cap,love-yall,the-goat,1,0
+"semantic+expansions+lexicon+negatives",context,"I'm being so serious right now, I'm not joking",no-cap,no-cap,clown,crying-rn,1,0
+"semantic+expansions+lexicon+negatives",exact,"slay queen",slay,slay,the-goat,mid,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"you look absolutely amazing in that outfit",slay,slay,thank-you,the-goat,1,0
+"semantic+expansions+lexicon+negatives",slang,"you ate that up and left no crumbs",slay,slay,so-done,pizza-night,1,0
+"semantic+expansions+lexicon+negatives",context,"just got the job offer after that interview!!",slay,lets-go,red-flag,spill-tea,0,0
+"semantic+expansions+lexicon+negatives",exact,"oh well it is what it is",it-is-what-it-is,it-is-what-it-is,we-move,bet,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"nothing we can do about it now",it-is-what-it-is,it-is-what-it-is,spill-tea,we-move,1,0
+"semantic+expansions+lexicon+negatives",slang,"welp. shrug",it-is-what-it-is,it-is-what-it-is,we-move,melting,1,0
+"semantic+expansions+lexicon+negatives",context,"my flight got cancelled again, guess I'm stuck here",it-is-what-it-is,it-is-what-it-is,lets-go,so-done,1,0
+"semantic+expansions+lexicon+negatives",exact,"literally crying rn",crying-rn,crying-rn,im-dead,heartbroken,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"I'm so sad I'm in tears",crying-rn,crying-rn,im-dead,heartbroken,1,0
+"semantic+expansions+lexicon+negatives",slang,"I'm sobbing this is so sad",crying-rn,crying-rn,heartbroken,im-dead,1,0
+"semantic+expansions+lexicon+negatives",context,"the ending of that movie destroyed me emotionally",crying-rn,heartbroken,crying-rn,melting,0,0
+"semantic+expansions+lexicon+negatives",exact,"that's a huge red flag",red-flag,red-flag,lets-go,no-cap,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"that's a warning sign, stay away from him",red-flag,red-flag,it-is-what-it-is,heartbroken,1,0
+"semantic+expansions+lexicon+negatives",slang,"run bestie, he's sus",red-flag,red-flag,love-yall,no-cap,1,0
+"semantic+expansions+lexicon+negatives",context,"he still texts his ex every night and gets mad when I go out",red-flag,heartbroken,red-flag,it-is-what-it-is,0,0
+"semantic+expansions+lexicon+negatives",exact,"messi is the goat",the-goat,the-goat,mid,love-yall,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"best of all time, nobody comes close",the-goat,the-goat,youre-cooked,love-yall,1,0
+"semantic+expansions+lexicon+negatives",slang,"he's so goated",the-goat,the-goat,lets-go,mid,1,0
+"semantic+expansions+lexicon+negatives",context,"she just won her fifth championship in a row",the-goat,omw,heartbroken,spill-tea,0,0
+"semantic+expansions+lexicon+negatives",exact,"that's clown behavior",clown,clown,im-dead,slay,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"you're being ridiculous and making a fool of yourself",clown,clown,big-brain,no-cap,1,0
+"semantic+expansions+lexicon+negatives",slang,"you're such a goofy",clown,clown,big-brain,the-goat,1,0
+"semantic+expansions+lexicon+negatives",context,"he showed up to the wrong exam room and argued with the proctor",clown,spill-tea,red-flag,melting,0,0
+"semantic+expansions+lexicon+negatives",exact,"I'm so done with this class",so-done,so-done,melting,youre-cooked,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"I'm exhausted and I give up",so-done,so-done,crying-rn,youre-cooked,1,0
+"semantic+expansions+lexicon+negatives",slang,"I can't anymore, I'm over it",so-done,melting,so-done,youre-cooked,0,0
+"semantic+expansions+lexicon+negatives",context,"third all-nighter this week and the code still doesn't compile",so-done,so-done,touch-grass,mid,1,0
+"semantic+expansions+lexicon+negatives",exact,"spill the tea",spill-tea,spill-tea,say-less,omw,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"tell me everything that happened",spill-tea,spill-tea,it-is-what-it-is,lets-go,1,0
+"semantic+expansions+lexicon+negatives",slang,"wait what's the gossip, I need details",spill-tea,spill-tea,say-less,melting,1,0
+"semantic+expansions+lexicon+negatives",context,"wait what happened with sarah and mike??",spill-tea,spill-tea,we-move,heartbroken,1,0
+"semantic+expansions+lexicon+negatives",exact,"pizza night anyone?",pizza-night,pizza-night,spill-tea,say-less,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"want to grab dinner together tonight",pizza-night,pizza-night,omw,say-less,1,0
+"semantic+expansions+lexicon+negatives",slang,"who's tryna get food rn",pizza-night,pizza-night,heartbroken,spill-tea,1,0
+"semantic+expansions+lexicon+negatives",context,"I'm starving and don't want to cook",pizza-night,pizza-night,so-done,youre-cooked,1,0
+"semantic+expansions+lexicon+negatives",exact,"let's go!!",lets-go,lets-go,we-move,so-done,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"yes!! I'm so excited for you",lets-go,lets-go,slay,youre-cooked,1,0
+"semantic+expansions+lexicon+negatives",slang,"W W W huge dub",lets-go,lets-go,the-goat,big-brain,1,0
+"semantic+expansions+lexicon+negatives",context,"we just won the game in overtime",lets-go,the-goat,lets-go,so-done,0,0
+"semantic+expansions+lexicon+negatives",exact,"I'm melting from embarrassment",melting,clown,melting,crying-rn,0,0
+"semantic+expansions+lexicon+negatives",paraphrase,"this is so awkward I want to disappear",melting,melting,touch-grass,we-move,1,0
+"semantic+expansions+lexicon+negatives",slang,"the cringe is unbearable",melting,melting,crying-rn,im-dead,1,0
+"semantic+expansions+lexicon+negatives",context,"I just waved at someone who was waving at the person behind me",melting,melting,say-less,clown,1,0
+"semantic+expansions+lexicon+negatives",exact,"thank you so much!",thank-you,thank-you,love-yall,lets-go,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"I really appreciate your help",thank-you,thank-you,love-yall,bet,1,0
+"semantic+expansions+lexicon+negatives",slang,"tysm you're a lifesaver",thank-you,thank-you,love-yall,bet,1,0
+"semantic+expansions+lexicon+negatives",context,"you covered my shift so I could go to the concert",thank-you,pizza-night,omw,clown,0,0
+"semantic+expansions+lexicon+negatives",exact,"say less",say-less,bet,say-less,omw,0,1
+"semantic+expansions+lexicon+negatives",paraphrase,"you don't need to explain, I'm in",say-less,say-less,so-done,bet,1,0
+"semantic+expansions+lexicon+negatives",slang,"already on it, no need to convince me",say-less,say-less,thank-you,youre-cooked,1,0
+"semantic+expansions+lexicon+negatives",context,"free food in the student center?? I'm there",say-less,say-less,so-done,omw,1,0
+"semantic+expansions+lexicon+negatives",exact,"didn't get it but we move",we-move,it-is-what-it-is,we-move,lets-go,0,0
+"semantic+expansions+lexicon+negatives",paraphrase,"time to move on and keep going",we-move,it-is-what-it-is,we-move,heartbroken,0,0
+"semantic+expansions+lexicon+negatives",slang,"onto the next one, not letting it stop me",we-move,we-move,im-dead,spill-tea,1,0
+"semantic+expansions+lexicon+negatives",context,"got rejected from that internship but I have two more interviews",we-move,we-move,it-is-what-it-is,spill-tea,1,0
+"semantic+expansions+lexicon+negatives",exact,"big brain move",big-brain,big-brain,it-is-what-it-is,we-move,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"that's a really clever idea",big-brain,big-brain,im-dead,youre-cooked,1,0
+"semantic+expansions+lexicon+negatives",slang,"genius level play, 200 iq",big-brain,big-brain,clown,the-goat,1,0
+"semantic+expansions+lexicon+negatives",context,"what if we just split the project so each person writes one section",big-brain,big-brain,pizza-night,slay,1,0
+"semantic+expansions+lexicon+negatives",exact,"I'm heartbroken",heartbroken,heartbroken,crying-rn,youre-cooked,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"she broke up with me and I'm devastated",heartbroken,heartbroken,spill-tea,youre-cooked,1,0
+"semantic+expansions+lexicon+negatives",slang,"I got my heart stomped on fr",heartbroken,no-cap,love-yall,the-goat,0,0
+"semantic+expansions+lexicon+negatives",context,"we were together for three years and he just ended it over text",heartbroken,heartbroken,we-move,youre-cooked,1,0
+"semantic+expansions+lexicon+negatives",exact,"love y'all",love-yall,love-yall,slay,lets-go,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"you guys mean so much to me",love-yall,love-yall,thank-you,it-is-what-it-is,1,0
+"semantic+expansions+lexicon+negatives",slang,"my besties fr, ily all",love-yall,love-yall,no-cap,thank-you,1,0
+"semantic+expansions+lexicon+negatives",context,"thanks for the surprise birthday party everyone",love-yall,pizza-night,lets-go,slay,0,0
+"semantic+expansions+lexicon+negatives",exact,"omw",omw,omw,say-less,touch-grass,1,0
+"semantic+expansions+lexicon+negatives",paraphrase,"I'm heading over right now",omw,omw,say-less,bet,1,0
+"semantic+expansions+lexicon+negatives",slang,"pulling up in 5",omw,omw,pizza-night,mid,1,1
+"semantic+expansions+lexicon+negatives",context,"leaving my dorm now, be there in ten",omw,omw,mid,bet,1,0
+"semantic+expansions+lexicon+negatives",none,"i cooked dinner for my family tonight",,so-done,pizza-night,spill-tea,0,0
+"semantic+expansions+lexicon+negatives",none,"the chicken needs to be cooked for 40 more minutes",,so-done,pizza-night,spill-tea,0,0
+"semantic+expansions+lexicon+negatives",none,"my phone is dead, i will text you when it charges",,so-done,youre-cooked,touch-grass,0,0
+"semantic+expansions+lexicon+negatives",none,"the plant on my desk is dead again",,so-done,youre-cooked,no-cap,0,0
+"semantic+expansions+lexicon+negatives",none,"can you mow the grass this weekend",,red-flag,so-done,omw,0,0
+"semantic+expansions+lexicon+negatives",none,"touch the screen twice to unlock it",,touch-grass,say-less,we-move,0,0
+"semantic+expansions+lexicon+negatives",none,"the lifeguard put up a red flag at the beach",,clown,touch-grass,thank-you,0,0
+"semantic+expansions+lexicon+negatives",none,"he lost a bet with his brother",,say-less,youre-cooked,we-move,0,0
+"semantic+expansions+lexicon+negatives",none,"the goat at the petting zoo tried to eat my sleeve",,slay,pizza-night,im-dead,0,0
+"semantic+expansions+lexicon+negatives",none,"the ice cream is melting in the car",,pizza-night,omw,so-done,0,0
+"semantic+expansions+lexicon+negatives",none,"put the cap back on the marker",,clown,we-move,big-brain,0,0
+"semantic+expansions+lexicon+negatives",none,"i am making green tea, do you want some",,bet,pizza-night,so-done,0,0
+"semantic+expansions+lexicon+negatives",none,"the clown at the birthday party was hired for two hours",,big-brain,pizza-night,spill-tea,0,0
+"semantic+expansions+lexicon+negatives",none,"i'm done with the laundry, it's in the dryer",,we-move,pizza-night,clown,0,0
+"semantic+expansions+lexicon+negatives",none,"we move into the new apartment on the first",,it-is-what-it-is,touch-grass,omw,0,0
+"semantic+expansions+lexicon+negatives",none,"the pizza place closes at 10 on weekdays",,omw,mid,the-goat,0,0
+"semantic+expansions+lexicon+negatives",none,"let's go over the slides before class",,slay,im-dead,melting,0,0
+"semantic+expansions+lexicon+negatives",none,"the brain scan results came back normal",,heartbroken,crying-rn,youre-cooked,0,0
+"semantic+expansions+lexicon+negatives",none,"midterm grades are posted on the portal",,mid,love-yall,thank-you,0,0
+"semantic+expansions+lexicon+negatives",none,"say the full address slowly so i can write it down",,bet,say-less,melting,0,0
+"llm (claude, labels only)",exact,"omg I'm dead this video",im-dead,im-dead,crying-rn,,1,0
+"llm (claude, labels only)",paraphrase,"I can't stop laughing at this",im-dead,im-dead,crying-rn,,1,0
+"llm (claude, labels only)",slang,"LMAOOO I'm wheezing",im-dead,im-dead,crying-rn,,1,0
+"llm (claude, labels only)",context,"did you see what he did at the party last night hahahaha",im-dead,im-dead,spill-tea,clown,1,0
+"llm (claude, labels only)",exact,"bro you're cooked",youre-cooked,youre-cooked,im-dead,clown,1,0
+"llm (claude, labels only)",paraphrase,"it's over for you",youre-cooked,youre-cooked,clown,im-dead,1,1
+"llm (claude, labels only)",slang,"you're so finished lol, no coming back from that",youre-cooked,youre-cooked,im-dead,clown,1,0
+"llm (claude, labels only)",context,"the final is tomorrow and you haven't opened the textbook?",youre-cooked,youre-cooked,clown,red-flag,1,0
+"llm (claude, labels only)",exact,"bet see you there",bet,bet,omw,say-less,1,0
+"llm (claude, labels only)",paraphrase,"okay sounds good to me",bet,bet,say-less,we-move,1,0
+"llm (claude, labels only)",slang,"say no more, I'm down",bet,say-less,bet,lets-go,0,0
+"llm (claude, labels only)",context,"yeah 7 at the library works for me",bet,bet,say-less,omw,1,0
+"llm (claude, labels only)",exact,"honestly that album was mid",mid,mid,it-is-what-it-is,,1,0
+"llm (claude, labels only)",paraphrase,"that movie was so average",mid,mid,,,1,0
+"llm (claude, labels only)",slang,"it was aight, nothing special",mid,mid,it-is-what-it-is,,1,0
+"llm (claude, labels only)",context,"everyone hyped that restaurant up but the food was just okay",mid,mid,it-is-what-it-is,,1,0
+"llm (claude, labels only)",exact,"go touch grass",touch-grass,touch-grass,clown,youre-cooked,1,0
+"llm (claude, labels only)",paraphrase,"you need to log off and go outside",touch-grass,touch-grass,youre-cooked,clown,1,0
+"llm (claude, labels only)",slang,"you're way too chronically online",touch-grass,touch-grass,clown,youre-cooked,1,0
+"llm (claude, labels only)",context,"you've been on twitter arguing with strangers for 6 hours",touch-grass,touch-grass,clown,youre-cooked,1,0
+"llm (claude, labels only)",exact,"no cap that was the best burger ever",no-cap,no-cap,the-goat,slay,1,0
+"llm (claude, labels only)",paraphrase,"I swear I'm telling the truth",no-cap,no-cap,,,1,0
+"llm (claude, labels only)",slang,"deadass fr fr",no-cap,no-cap,,,1,0
+"llm (claude, labels only)",context,"I'm being so serious right now, I'm not joking",no-cap,no-cap,,,1,0
+"llm (claude, labels only)",exact,"slay queen",slay,slay,the-goat,lets-go,1,0
+"llm (claude, labels only)",paraphrase,"you look absolutely amazing in that outfit",slay,slay,the-goat,no-cap,1,0
+"llm (claude, labels only)",slang,"you ate that up and left no crumbs",slay,slay,the-goat,lets-go,1,0
+"llm (claude, labels only)",context,"just got the job offer after that interview!!",slay,lets-go,slay,the-goat,0,0
+"llm (claude, labels only)",exact,"oh well it is what it is",it-is-what-it-is,it-is-what-it-is,we-move,so-done,1,0
+"llm (claude, labels only)",paraphrase,"nothing we can do about it now",it-is-what-it-is,it-is-what-it-is,we-move,so-done,1,0
+"llm (claude, labels only)",slang,"welp. shrug",it-is-what-it-is,it-is-what-it-is,we-move,so-done,1,0
+"llm (claude, labels only)",context,"my flight got cancelled again, guess I'm stuck here",it-is-what-it-is,it-is-what-it-is,so-done,crying-rn,1,0
+"llm (claude, labels only)",exact,"literally crying rn",crying-rn,crying-rn,im-dead,heartbroken,1,0
+"llm (claude, labels only)",paraphrase,"I'm so sad I'm in tears",crying-rn,crying-rn,heartbroken,so-done,1,0
+"llm (claude, labels only)",slang,"I'm sobbing this is so sad",crying-rn,crying-rn,heartbroken,,1,0
+"llm (claude, labels only)",context,"the ending of that movie destroyed me emotionally",crying-rn,crying-rn,heartbroken,im-dead,1,0
+"llm (claude, labels only)",exact,"that's a huge red flag",red-flag,red-flag,clown,so-done,1,0
+"llm (claude, labels only)",paraphrase,"that's a warning sign, stay away from him",red-flag,red-flag,clown,,1,0
+"llm (claude, labels only)",slang,"run bestie, he's sus",red-flag,red-flag,clown,spill-tea,1,0
+"llm (claude, labels only)",context,"he still texts his ex every night and gets mad when I go out",red-flag,red-flag,clown,so-done,1,0
+"llm (claude, labels only)",exact,"messi is the goat",the-goat,the-goat,no-cap,slay,1,0
+"llm (claude, labels only)",paraphrase,"best of all time, nobody comes close",the-goat,the-goat,no-cap,slay,1,0
+"llm (claude, labels only)",slang,"he's so goated",the-goat,the-goat,slay,no-cap,1,0
+"llm (claude, labels only)",context,"she just won her fifth championship in a row",the-goat,the-goat,slay,lets-go,1,0
+"llm (claude, labels only)",exact,"that's clown behavior",clown,clown,red-flag,so-done,1,0
+"llm (claude, labels only)",paraphrase,"you're being ridiculous and making a fool of yourself",clown,clown,touch-grass,red-flag,1,0
+"llm (claude, labels only)",slang,"you're such a goofy",clown,clown,im-dead,,1,0
+"llm (claude, labels only)",context,"he showed up to the wrong exam room and argued with the proctor",clown,clown,im-dead,youre-cooked,1,0
+"llm (claude, labels only)",exact,"I'm so done with this class",so-done,so-done,it-is-what-it-is,crying-rn,1,0
+"llm (claude, labels only)",paraphrase,"I'm exhausted and I give up",so-done,so-done,it-is-what-it-is,melting,1,0
+"llm (claude, labels only)",slang,"I can't anymore, I'm over it",so-done,so-done,it-is-what-it-is,we-move,1,0
+"llm (claude, labels only)",context,"third all-nighter this week and the code still doesn't compile",so-done,so-done,crying-rn,it-is-what-it-is,1,0
+"llm (claude, labels only)",exact,"spill the tea",spill-tea,spill-tea,,,1,0
+"llm (claude, labels only)",paraphrase,"tell me everything that happened",spill-tea,spill-tea,,,1,0
+"llm (claude, labels only)",slang,"wait what's the gossip, I need details",spill-tea,spill-tea,,,1,0
+"llm (claude, labels only)",context,"wait what happened with sarah and mike??",spill-tea,spill-tea,,,1,0
+"llm (claude, labels only)",exact,"pizza night anyone?",pizza-night,pizza-night,lets-go,omw,1,0
+"llm (claude, labels only)",paraphrase,"want to grab dinner together tonight",pizza-night,pizza-night,bet,omw,1,0
+"llm (claude, labels only)",slang,"who's tryna get food rn",pizza-night,pizza-night,omw,lets-go,1,0
+"llm (claude, labels only)",context,"I'm starving and don't want to cook",pizza-night,pizza-night,so-done,melting,1,0
+"llm (claude, labels only)",exact,"let's go!!",lets-go,lets-go,slay,bet,1,0
+"llm (claude, labels only)",paraphrase,"yes!! I'm so excited for you",lets-go,lets-go,slay,love-yall,1,0
+"llm (claude, labels only)",slang,"W W W huge dub",lets-go,lets-go,slay,the-goat,1,0
+"llm (claude, labels only)",context,"we just won the game in overtime",lets-go,lets-go,the-goat,slay,1,0
+"llm (claude, labels only)",exact,"I'm melting from embarrassment",melting,melting,im-dead,crying-rn,1,0
+"llm (claude, labels only)",paraphrase,"this is so awkward I want to disappear",melting,melting,im-dead,so-done,1,0
+"llm (claude, labels only)",slang,"the cringe is unbearable",melting,im-dead,clown,so-done,0,0
+"llm (claude, labels only)",context,"I just waved at someone who was waving at the person behind me",melting,im-dead,clown,crying-rn,0,0
+"llm (claude, labels only)",exact,"thank you so much!",thank-you,thank-you,love-yall,,1,0
+"llm (claude, labels only)",paraphrase,"I really appreciate your help",thank-you,thank-you,love-yall,,1,0
+"llm (claude, labels only)",slang,"tysm you're a lifesaver",thank-you,thank-you,the-goat,love-yall,1,0
+"llm (claude, labels only)",context,"you covered my shift so I could go to the concert",thank-you,thank-you,the-goat,love-yall,1,0
+"llm (claude, labels only)",exact,"say less",say-less,say-less,bet,we-move,1,1
+"llm (claude, labels only)",paraphrase,"you don't need to explain, I'm in",say-less,say-less,bet,omw,1,0
+"llm (claude, labels only)",slang,"already on it, no need to convince me",say-less,say-less,bet,omw,1,0
+"llm (claude, labels only)",context,"free food in the student center?? I'm there",say-less,omw,lets-go,say-less,0,0
+"llm (claude, labels only)",exact,"didn't get it but we move",we-move,we-move,it-is-what-it-is,heartbroken,1,0
+"llm (claude, labels only)",paraphrase,"time to move on and keep going",we-move,we-move,it-is-what-it-is,lets-go,1,0
+"llm (claude, labels only)",slang,"onto the next one, not letting it stop me",we-move,we-move,it-is-what-it-is,lets-go,1,0
+"llm (claude, labels only)",context,"got rejected from that internship but I have two more interviews",we-move,we-move,it-is-what-it-is,heartbroken,1,0
+"llm (claude, labels only)",exact,"big brain move",big-brain,big-brain,the-goat,slay,1,0
+"llm (claude, labels only)",paraphrase,"that's a really clever idea",big-brain,big-brain,the-goat,slay,1,0
+"llm (claude, labels only)",slang,"genius level play, 200 iq",big-brain,big-brain,the-goat,slay,1,0
+"llm (claude, labels only)",context,"what if we just split the project so each person writes one section",big-brain,big-brain,bet,say-less,1,0
+"llm (claude, labels only)",exact,"I'm heartbroken",heartbroken,heartbroken,crying-rn,it-is-what-it-is,1,0
+"llm (claude, labels only)",paraphrase,"she broke up with me and I'm devastated",heartbroken,heartbroken,crying-rn,so-done,1,0
+"llm (claude, labels only)",slang,"I got my heart stomped on fr",heartbroken,heartbroken,crying-rn,it-is-what-it-is,1,0
+"llm (claude, labels only)",context,"we were together for three years and he just ended it over text",heartbroken,heartbroken,crying-rn,red-flag,1,0
+"llm (claude, labels only)",exact,"love y'all",love-yall,love-yall,thank-you,,1,0
+"llm (claude, labels only)",paraphrase,"you guys mean so much to me",love-yall,love-yall,thank-you,crying-rn,1,0
+"llm (claude, labels only)",slang,"my besties fr, ily all",love-yall,love-yall,the-goat,thank-you,1,0
+"llm (claude, labels only)",context,"thanks for the surprise birthday party everyone",love-yall,thank-you,love-yall,crying-rn,0,0
+"llm (claude, labels only)",exact,"omw",omw,omw,lets-go,bet,1,0
+"llm (claude, labels only)",paraphrase,"I'm heading over right now",omw,omw,lets-go,bet,1,0
+"llm (claude, labels only)",slang,"pulling up in 5",omw,omw,bet,lets-go,1,1
+"llm (claude, labels only)",context,"leaving my dorm now, be there in ten",omw,omw,lets-go,bet,1,0
+"llm (claude, labels only)",none,"i cooked dinner for my family tonight",,love-yall,,,0,0
+"llm (claude, labels only)",none,"the chicken needs to be cooked for 40 more minutes",,,,,0,0
+"llm (claude, labels only)",none,"my phone is dead, i will text you when it charges",,,,,0,0
+"llm (claude, labels only)",none,"the plant on my desk is dead again",,it-is-what-it-is,heartbroken,crying-rn,0,0
+"llm (claude, labels only)",none,"can you mow the grass this weekend",,,,,0,0
+"llm (claude, labels only)",none,"touch the screen twice to unlock it",,,,,0,0
+"llm (claude, labels only)",none,"the lifeguard put up a red flag at the beach",,,,,0,0
+"llm (claude, labels only)",none,"he lost a bet with his brother",,im-dead,youre-cooked,clown,0,0
+"llm (claude, labels only)",none,"the goat at the petting zoo tried to eat my sleeve",,im-dead,crying-rn,,0,0
+"llm (claude, labels only)",none,"the ice cream is melting in the car",,melting,,,0,0
+"llm (claude, labels only)",none,"put the cap back on the marker",,,,,0,0
+"llm (claude, labels only)",none,"i am making green tea, do you want some",,,,,0,0
+"llm (claude, labels only)",none,"the clown at the birthday party was hired for two hours",,,,,0,0
+"llm (claude, labels only)",none,"i'm done with the laundry, it's in the dryer",,,,,0,0
+"llm (claude, labels only)",none,"we move into the new apartment on the first",,lets-go,,,0,0
+"llm (claude, labels only)",none,"the pizza place closes at 10 on weekdays",,pizza-night,,,0,0
+"llm (claude, labels only)",none,"let's go over the slides before class",,,,,0,0
+"llm (claude, labels only)",none,"the brain scan results came back normal",,lets-go,thank-you,,0,0
+"llm (claude, labels only)",none,"midterm grades are posted on the portal",,,,,0,0
+"llm (claude, labels only)",none,"say the full address slowly so i can write it down",,,,,0,0

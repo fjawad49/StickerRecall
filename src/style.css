@@ -1,0 +1,121 @@
+:root {
+  --bg: #eef0f4;
+  --phone: #ffffff;
+  --ink: #1c1d21;
+  --muted: #7a7f8a;
+  --line: #e4e6eb;
+  --accent: #2f6bff;
+  --bubble-in: #f0f1f4;
+  --strip: #f6f7f9;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.hidden { display: none !important; }
+
+/* ---------- researcher controls ---------- */
+.controls { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: center; padding: 12px; font-size: 13px; }
+.segmented { display: inline-flex; background: #dfe2e8; border-radius: 9px; padding: 3px; }
+.segmented button { border: 0; background: none; padding: 6px 12px; border-radius: 7px; color: var(--muted); }
+.segmented button.active { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, .12); font-weight: 600; }
+.toggle { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); }
+.status { color: var(--muted); }
+.status.ready { color: #1a8a4a; }
+
+/* ---------- phone frame ---------- */
+.phone {
+  position: relative; width: min(390px, 100vw); height: min(780px, calc(100vh - 60px));
+  background: var(--phone); border-radius: 28px; overflow: hidden;
+  box-shadow: 0 10px 40px rgba(20, 30, 60, .15); display: flex; flex-direction: column;
+}
+@media (max-width: 480px) {
+  .controls { padding: 6px; }
+  .phone { border-radius: 0; height: calc(100vh - 48px); box-shadow: none; }
+}
+
+.chat-header { display: flex; align-items: center; gap: 10px; padding: 14px 14px 10px; border-bottom: 1px solid var(--line); }
+.avatar { width: 36px; height: 36px; border-radius: 50%; background: #ffe7b8; display: grid; place-items: center; font-size: 20px; }
+.chat-title { font-weight: 650; }
+.chat-sub { font-size: 12px; color: var(--muted); }
+.chat-header .icon-btn { margin-left: auto; }
+.icon-btn { border: 0; background: none; font-size: 22px; width: 40px; height: 40px; border-radius: 50%; }
+.icon-btn:hover { background: var(--strip); }
+.link-btn { border: 0; background: none; color: var(--accent); margin-left: auto; }
+
+/* ---------- messages ---------- */
+.messages { flex: 1; overflow-y: auto; padding: 14px 12px; display: flex; flex-direction: column; gap: 6px; }
+.msg { max-width: 75%; display: flex; flex-direction: column; }
+.msg.in { align-self: flex-start; }
+.msg.out { align-self: flex-end; align-items: flex-end; }
+.msg .who { font-size: 11px; color: var(--muted); margin: 4px 10px 2px; }
+.bubble { padding: 8px 12px; border-radius: 18px; line-height: 1.35; word-wrap: break-word; }
+.msg.in .bubble { background: var(--bubble-in); border-bottom-left-radius: 6px; }
+.msg.out .bubble { background: var(--accent); color: #fff; border-bottom-right-radius: 6px; }
+.msg .sticker { --size: 120px; }
+
+/* ---------- sticker look: image cutout (or emoji) with a white die-cut border ---------- */
+.sticker {
+  --size: 72px;
+  width: var(--size); height: var(--size); position: relative; display: grid; place-items: center;
+  filter: drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff) drop-shadow(0 2px 3px rgba(0, 0, 0, .25));
+  user-select: none;
+}
+.sticker .emoji { font-size: calc(var(--size) * .58); line-height: 1; transform: rotate(-4deg); }
+/* image cutouts: the drop-shadow filter on .sticker gives transparent PNGs a white die-cut border */
+.sticker .art { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12%; transform: rotate(-3deg); pointer-events: none; }
+
+/* ---------- suggestion strip (StickerRecall / exact-label modes) ---------- */
+.suggestions { display: flex; align-items: center; gap: 4px; padding: 6px 8px; background: var(--strip); border-top: 1px solid var(--line); animation: rise .15s ease-out; }
+@keyframes rise { from { transform: translateY(8px); opacity: 0; } to { transform: none; opacity: 1; } }
+.suggestion-list { display: flex; gap: 6px; flex: 1; }
+.suggestion { border: 0; background: #fff; border-radius: 14px; padding: 4px; display: flex; flex-direction: column; align-items: center; box-shadow: 0 1px 2px rgba(0, 0, 0, .08); }
+.suggestion .why { font-size: 10px; color: var(--muted); max-width: 90px; text-align: center; line-height: 1.2; padding: 2px 2px 0; }
+.suggestion-list .note { font-size: 13px; color: var(--muted); padding: 8px 4px; }
+.suggestion-list .note-action { border: 0; background: none; color: var(--accent); font-weight: 600; padding: 4px 6px; }
+.dismiss { border: 0; background: none; color: var(--muted); width: 32px; height: 32px; border-radius: 50%; }
+.dismiss:hover { background: #e9ebef; }
+
+/* ---------- browse panel ---------- */
+.panel { height: 260px; border-top: 1px solid var(--line); background: var(--strip); display: flex; flex-direction: column; }
+.panel-title { font-size: 12px; color: var(--muted); padding: 8px 12px 0; }
+.grid { flex: 1; overflow-y: auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 8px 10px 12px; }
+.grid button { border: 0; background: none; display: grid; place-items: center; border-radius: 12px; padding: 4px 0; }
+.grid button:hover { background: #e9ebef; }
+.grid .add-tile { border: 2px solid var(--accent); color: var(--accent); font-size: 30px; margin: 6px; }
+
+/* ---------- composer ---------- */
+.composer { display: flex; align-items: center; gap: 6px; padding: 8px 10px 14px; border-top: 1px solid var(--line); }
+.composer input { flex: 1; border: 1px solid var(--line); border-radius: 20px; padding: 10px 14px; font-size: 16px; outline: none; }
+.composer input:focus { border-color: var(--accent); }
+.send { border: 0; width: 36px; height: 36px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 18px; font-weight: 700; }
+
+/* ---------- toast (undo) ---------- */
+.toast { position: absolute; left: 50%; bottom: 140px; transform: translateX(-50%); background: #26282e; color: #fff; padding: 8px 8px 8px 14px; border-radius: 12px; font-size: 14px; display: flex; gap: 12px; align-items: center; box-shadow: 0 4px 14px rgba(0, 0, 0, .2); z-index: 5; }
+.toast button { border: 0; background: none; color: #8fb0ff; font-weight: 600; padding: 4px 6px; }
+
+/* ---------- sticker label editor ---------- */
+.editor { position: absolute; inset: 0; background: var(--phone); display: flex; flex-direction: column; z-index: 10; }
+.editor-header { display: flex; align-items: center; gap: 6px; padding: 12px 14px 8px; border-bottom: 1px solid var(--line); }
+.editor-hint { font-size: 13px; color: var(--muted); margin: 10px 16px; }
+.editor-list { flex: 1; overflow-y: auto; padding: 0 12px 20px; display: flex; flex-direction: column; gap: 10px; }
+.editor-row { display: grid; grid-template-columns: 64px 1fr; gap: 10px; align-items: start; padding: 10px; border: 1px solid var(--line); border-radius: 14px; }
+.editor-row .sticker { --size: 60px; }
+.editor-row label { font-size: 11px; color: var(--muted); display: block; margin-top: 2px; }
+.editor-row input { width: 100%; border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; font-size: 14px; margin-top: 2px; }
+.editor-row .meta { font-size: 11px; color: var(--muted); margin-top: 6px; display: flex; gap: 8px; align-items: center; }
+.editor-row .meta button { border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 3px 8px; font-size: 12px; }
+.editor-row .meta .delete { color: #c23b3b; margin-left: auto; }
+.editor-row .row-status { font-size: 12px; color: #8a5a00; margin-top: 4px; }
+.editor-row .row-status:empty { display: none; }
+.icon-btn svg { vertical-align: middle; color: var(--accent); }
+
+/* add sticker */
+.add-btn { margin: 0 12px 10px; border: 1px dashed var(--accent); background: #f3f6ff; color: var(--accent); border-radius: 12px; padding: 10px; font-weight: 600; }
+.add-form { margin: 0 12px 10px; border-color: var(--accent); }
+.add-form .meta button[type="submit"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+.pick { width: 64px; height: 64px; border: 1px dashed var(--muted); border-radius: 12px; display: grid; place-items: center; cursor: pointer; overflow: hidden; }
+.pick span { font-size: 11px; color: var(--muted); text-align: center; line-height: 1.3; }
+.pick img { width: 100%; height: 100%; object-fit: contain; }

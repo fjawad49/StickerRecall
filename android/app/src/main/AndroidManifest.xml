@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- only used by "My stickers" to ask the laptop's dev server for Claude variants -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:label="StickerRecall"
+        android:icon="@android:drawable/sym_def_app_icon"
+        android:theme="@android:style/Theme.Material.Light.DarkActionBar"
+        android:usesCleartextTraffic="true">
+
+        <!-- setup screen: enable the keyboard, settings, self-test -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- add your own stickers (Claude variants come from the laptop's dev server) -->
+        <activity
+            android:name=".StickersActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- mock group chat for demos (the emulator can't send picture messages) -->
+        <activity
+            android:name=".ChatActivity"
+            android:exported="true"
+            android:label="Besties"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- separate launcher icon for the slide 1 "too late" recording (browse grid + moving chat) -->
+        <activity
+            android:name=".TooLateDemoActivity"
+            android:exported="true"
+            android:label="Too-late demo"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- the keyboard itself -->
+        <service
+            android:name=".StickerKeyboardService"
+            android:label="StickerRecall"
+            android:permission="android.permission.BIND_INPUT_METHOD"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/method" />
+        </service>
+
+        <!-- lets other apps (e.g. Google Messages) read the sticker image we insert -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.stickers"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+</manifest>
